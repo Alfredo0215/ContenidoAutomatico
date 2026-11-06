@@ -1,10 +1,10 @@
 # Proyecto: sistema de IA para producir videos y Shorts de YouTube
 
-@docs/investigacion/youtube-contenido-ia/00-indice.md
+@docs/investigacion/Youtube-contenido-ia/00-indice.md
 
 ## Qué es este proyecto
 - Visión a largo plazo: un sistema que automatiza, o convierte en una secuencia de pasos e instrucciones para Claude Code, el proceso de producir videos y Shorts de YouTube sobre temas que la investigación muestre con potencial.
-- Estado: fase de diseño. Idioma de los videos: español, provisional. Nicho: en elección, con finalistas #4 Historia y #2 Divulgación científica (ver "Decisiones"). Todavía no hay código ni stack definidos: no los asumas; si una tarea depende de ellos, pregunta o declara el supuesto.
+- Estado: fase de diseño. Idioma de los videos: español, provisional. Nicho: #4 Historia (decidido el 2026-11-03). Formato: largo de 8-12 min con imágenes fijas y voz propia (ver "Decisiones"). Todavía no hay código ni stack definidos: no los asumas; si una tarea depende de ellos, pregunta o declara el supuesto.
 - Idioma de trabajo con el usuario: español.
 
 ## Para retomar el trabajo
@@ -35,9 +35,9 @@ Estas reglas existen porque el dossier documenta que YouTube no monetiza conteni
 
 ## Cómo usar el dossier de investigación
 - El índice (`00-indice.md`) se carga en cada sesión. Los anexos se leen solo cuando hacen falta:
-  - `docs/investigacion/youtube-contenido-ia/01-conocimiento.md`: definiciones, mecanismos, heurísticas, criterios de decisión, errores comunes.
-  - `docs/investigacion/youtube-contenido-ia/02-panorama.md`: herramientas, costos, restricciones, viabilidad y riesgos.
-  - `docs/investigacion/youtube-contenido-ia/fuentes.md`: comprobar referencias [Fn].
+  - `docs/investigacion/Youtube-contenido-ia/01-conocimiento.md`: definiciones, mecanismos, heurísticas, criterios de decisión, errores comunes.
+  - `docs/investigacion/Youtube-contenido-ia/02-panorama.md`: herramientas, costos, restricciones, viabilidad y riesgos.
+  - `docs/investigacion/Youtube-contenido-ia/fuentes.md`: comprobar referencias [Fn].
 - Fecha de corte del dossier: 2026-11-01. Todo lo marcado [volátil] (precios, cuotas de API, umbrales de monetización, licencias, políticas) se reverifica antes de basar una decisión en ello.
 - El dossier describe el dominio. Las decisiones del proyecto van en este archivo o en otros archivos del repositorio, no en el dossier.
 - Si algo no está cubierto por el dossier, dilo y busca o pregunta; no lo presentes como parte de él.
@@ -48,7 +48,7 @@ Los siguientes puntos están sin resolver en el dossier. No construyas sobre ell
 - Si la licencia gratuita de Remotion cubre el renderizado automatizado o requiere comprar "Renders".
 - Cuánto cuesta producir un video en el stack elegido frente al ingreso esperado por vista (Shorts paga muy poco por 1.000 vistas según estimaciones de terceros).
 - Cómo se alcanzarán los umbrales de monetización (1.000 suscriptores y 8.000 horas o 20M de vistas de Shorts en 90 días para nuevos solicitantes desde 2027-02-01).
-- Nicho: finalistas #4 Historia y #2 Divulgación científica, pendientes de la prueba de rentabilidad (ver `PLAN.md`). Formato (Shorts, largo o ambos): sin decidir.
+- Nicho y formato: decididos el 2026-11-03 (ver "Decisiones"). Se revisan en N = 15 videos publicados.
 
 ## Estructura prevista del sistema (provisional; confirma con el usuario antes de fijarla)
 Etapas que se desprenden del conocimiento del dominio, no una arquitectura decidida:
@@ -100,3 +100,17 @@ Propuesta de arquitectura y orden de fases (no confirmada): ver `PLAN.md`.
 - Regla de hueco **con fecha**: un tema cuenta solo si tiene un video publicado desde el 2024-11-01, con ≥ 100k vistas, en un canal de < 50k suscriptores.
 - RPM de Historia: sin cifra con método; se queda en el rango 1-3.
 - Finalistas para la prueba de rentabilidad: **#4 Historia** y **#2 Divulgación científica**, en español. #10-es y #9-es quedan como reserva; #7 queda fuera.
+
+### 2026-11-03 — Fase 0: regla de desempate del paso 5
+- Si la prueba de rentabilidad no separa a los finalistas, gana el que tenga mejor pago por hora en el peor escenario: RPM bajo, audiencia "como México" y 20 h por video. Se fijó antes de ver los números.
+- Resultado del paso 5 (sin decisión del usuario todavía): `docs/analisis/prueba-rentabilidad.md`.
+
+### 2026-11-03 — Fase 0: formato
+- Formato de la fase 1: **solo videos largos de 8-12 min**, con imágenes fijas que explican y narración con voz propia. Sin Shorts en la fase 1, para no mezclar los datos de tiempo y costo. Los Shorts recortados de los largos se pueden reconsiderar después.
+- Condiciones obligatorias (`docs/analisis/formato-imagenes-fijas.md`): las imágenes explican y no decoran; la estructura cambia entre videos; mover la cámara no cuenta como variación.
+- Se revisa en el punto de N = 15 videos publicados.
+
+### 2026-11-03 — Fase 0 cerrada: nicho
+- Nicho del primer canal: **#4 Historia, en español**, confirmado por el usuario. Ganó la prueba de rentabilidad en todas las combinaciones (`docs/analisis/prueba-rentabilidad.md`); el pago por hora es bajo y la muestra es pequeña.
+- #2 Divulgación queda como reserva junto con #10-es y #9-es.
+- Se revisa en el punto de N = 15 videos publicados.

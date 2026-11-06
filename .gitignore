@@ -1,0 +1,25 @@
+# Credenciales
+.env
+.env.*
+client_secret*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editores
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Videos y audio pesados
+*.mp4
+*.wav
+*.mp3

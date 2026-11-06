@@ -1,0 +1,87 @@
+import csv
+import os
+import re
+from datetime import date
+
+import requests
+
+API = "https://www.googleapis.com/youtube/v3"
+KEY = os.environ["YOUTUBE_API_KEY"]  # la clave nunca va en el código
+HOY = date.today().isoformat()  # fecha de la consulta, p. ej. "2026-11-02"
+
+BUSQUEDAS = {
+    "#2": ["ondas gravitacionales LIGO", "AlphaFold proteínas", "cráter Chicxulub iridio",
+           "telescopio James Webb", "CRISPR Mojica"],
+    "#4": ["mecanismo de Anticitera", "origen peste negra ADN", "Göbekli Tepe",
+           "1816 año sin verano", "Atlas catalán Cresques"],
+    "#7": ["Log4Shell log4j", "caída CrowdStrike 2024", "estudio METR IA programadores",
+           "cómo funcionan los transformers GPT", "AlphaGo cómo funciona"],
+    "#9-es": ["ampliación canal de Panamá esclusas", "variante de Pajares",
+              "hormigón romano por qué dura", "puente de Tacoma Narrows",
+              "acueducto de Segovia cómo se construyó"],
+    "#10-es": ["vuelo 447 Air France", "accidente Spanair JK5022", "Talgo rodadura desplazable",
+               "por qué el ancho ibérico", "colapso Línea 12 metro CDMX"],
+}
+
+
+def get(recurso, **params):
+    r = requests.get(f"{API}/{recurso}",
+                     params={"key": KEY, **params}, timeout=30)
+    r.raise_for_status()  # si la API responde con error, el script se detiene y lo muestra
+    return r.json().get("items", [])
+
+
+def segundos(iso):
+    # La API da la duración como "PT12M5S" (formato ISO 8601). Esto la pasa a segundos.
+    m = re.fullmatch(r"P(?:\d+D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso)
+    if not m:
+        return 0
+    h, mi, s = (int(x or 0) for x in m.groups())
+    return h * 3600 + mi * 60 + s
+
+
+filas = []
+for nicho, consultas in BUSQUEDAS.items():
+    for q in consultas:
+        # Se piden 50 (el máximo por llamada): search cuesta lo mismo de cuota con 15 o con 50,
+        # y así es más probable que, después de quitar los Shorts, queden 5.
+        ids = [it["id"]["videoId"] for it in
+               get("search", part="id", q=q, type="video", maxResults=50, relevanceLanguage="es")]
+        if not ids:
+            continue
+        videos = get(
+            "videos", part="snippet,statistics,contentDetails", id=",".join(ids))
+        orden = {vid: i for i, vid in enumerate(ids)}
+        # conserva el orden de relevancia
+        videos.sort(key=lambda v: orden[v["id"]])
+        largos = [v for v in videos if segundos(
+            v["contentDetails"]["duration"]) > 180][:5]
+        if not largos:
+            continue
+
+        id_canales = ",".join({v["snippet"]["channelId"] for v in largos})
+        canales = {c["id"]: c["statistics"]
+                   for c in get("channels", part="statistics", id=id_canales)}
+
+        for pos, v in enumerate(largos, 1):
+            c = canales.get(v["snippet"]["channelId"], {})
+            filas.append({
+                "nicho": nicho,
+                "busqueda": q,
+                "posicion": pos,
+                "titulo": v["snippet"]["title"],
+                "canal": v["snippet"]["channelTitle"],
+                "vistas": v["statistics"].get("viewCount", ""),
+                "fecha": v["snippet"]["publishedAt"][:10],
+                "suscriptores": c.get("subscriberCount", "oculto"),
+                "idioma_audio": v["snippet"].get("defaultAudioLanguage", "?"),
+                "fecha_consulta": HOY,
+            })
+
+# utf-8-sig: Excel lee bien las tildes
+with open("datos_youtube.csv", "w", newline="", encoding="utf-8-sig") as f:
+    w = csv.DictWriter(f, fieldnames=filas[0].keys())
+    w.writeheader()
+    w.writerows(filas)
+
+print(f"{len(filas)} filas guardadas en datos_youtube.csv")
