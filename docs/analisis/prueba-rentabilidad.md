@@ -12,7 +12,7 @@ Decisión del usuario (2026-11-03): si la prueba no separa a los nichos, gana el
 - **Regla de lectura:** si un nicho solo sale bien con el extremo alto de RPM o solo con audiencia "como España", se dice así; no cuenta como aprobado sin más.
 
 ## Datos de entrada
-- **Vistas:** del CSV del paso 4 (`C:\Users\flete\Desktop\Script-python\Info-youtube\datos_youtube.csv`), solo videos de canales con < 50k suscriptores publicados desde el 2024-11-01. Aquí no se aplica el corte de 100k vistas.
+- **Vistas:** del CSV del paso 4 (`Info-youtube/datos_youtube.csv`), solo videos de canales con < 50k suscriptores publicados desde el 2024-11-01. Aquí no se aplica el corte de 100k vistas.
 
   | Nicho | Videos que cumplen | Mediana de vistas | Máximo |
   |---|---|---|---|

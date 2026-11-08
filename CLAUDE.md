@@ -59,7 +59,7 @@ Etapas que se desprenden del conocimiento del dominio, no una arquitectura decid
 5. Subida programada y medición (YouTube Data API y Analytics API).
 6. Aprendizaje: qué videos funcionaron y por qué, para ajustar el siguiente.
 
-Propuesta de arquitectura y orden de fases (no confirmada): ver `PLAN.md`.
+Arquitectura de carpetas (confirmada el 2026-11-05) y orden de fases: ver `PLAN.md`.
 
 ## Convenciones del repositorio
 - Notas de trabajo y decisiones: Markdown en español.
@@ -103,7 +103,7 @@ Propuesta de arquitectura y orden de fases (no confirmada): ver `PLAN.md`.
 
 ### 2026-11-03 — Fase 0: regla de desempate del paso 5
 - Si la prueba de rentabilidad no separa a los finalistas, gana el que tenga mejor pago por hora en el peor escenario: RPM bajo, audiencia "como México" y 20 h por video. Se fijó antes de ver los números.
-- Resultado del paso 5 (sin decisión del usuario todavía): `docs/analisis/prueba-rentabilidad.md`.
+- Resultado del paso 5: `docs/analisis/prueba-rentabilidad.md`. No hizo falta aplicar el desempate.
 
 ### 2026-11-03 — Fase 0: formato
 - Formato de la fase 1: **solo videos largos de 8-12 min**, con imágenes fijas que explican y narración con voz propia. Sin Shorts en la fase 1, para no mezclar los datos de tiempo y costo. Los Shorts recortados de los largos se pueden reconsiderar después.
@@ -114,3 +114,10 @@ Propuesta de arquitectura y orden de fases (no confirmada): ver `PLAN.md`.
 - Nicho del primer canal: **#4 Historia, en español**, confirmado por el usuario. Ganó la prueba de rentabilidad en todas las combinaciones (`docs/analisis/prueba-rentabilidad.md`); el pago por hora es bajo y la muestra es pequeña.
 - #2 Divulgación queda como reserva junto con #10-es y #9-es.
 - Se revisa en el punto de N = 15 videos publicados.
+
+### 2026-11-05 — Fase 1: plan aceptado
+- Los 3-5 videos de la fase 1 **se publican**.
+- La hipótesis sobre la demanda de Historia (misterio o producción masiva con IA) se revisa **antes del primer video**, al menos en los dos canales que sostienen el hueco. El resultado no cambia el nicho ahora; se usa en la revisión de N = 15.
+- Editor de la fase 1: **CapCut**. Costo y condiciones [volátil]: reverificar al empezar.
+- Carpetas confirmadas: `tema/`, `guion/`, `produccion/`, `publicar/` y `metricas/`.
+- Pasos de producción, tabla de registro y lista de revisión: aceptados (ver `PLAN.md`).

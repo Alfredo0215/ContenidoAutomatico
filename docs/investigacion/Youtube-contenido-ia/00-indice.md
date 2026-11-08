@@ -41,9 +41,9 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 - No se midió tasa de éxito de canales con IA que cumplen la política (no hay datos).
 
 ## Anexos (leer bajo demanda)
-- `docs/investigacion/youtube-contenido-ia/01-conocimiento.md`: léelo cuando necesites definiciones, cómo funciona algo, heurísticas, criterios de decisión o errores comunes.
-- `docs/investigacion/youtube-contenido-ia/02-panorama.md`: léelo cuando necesites opciones concretas, herramientas, costos, restricciones o riesgos.
-- `docs/investigacion/youtube-contenido-ia/fuentes.md`: léelo cuando necesites comprobar una referencia [Fn].
+- `docs/investigacion/Youtube-contenido-ia/01-conocimiento.md`: léelo cuando necesites definiciones, cómo funciona algo, heurísticas, criterios de decisión o errores comunes.
+- `docs/investigacion/Youtube-contenido-ia/02-panorama.md`: léelo cuando necesites opciones concretas, herramientas, costos, restricciones o riesgos.
+- `docs/investigacion/Youtube-contenido-ia/fuentes.md`: léelo cuando necesites comprobar una referencia [Fn].
 
 ## Historial
 - 2026-11-01: versión inicial.
