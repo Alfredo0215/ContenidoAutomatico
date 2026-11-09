@@ -4,7 +4,7 @@
 
 ## Qué es este proyecto
 - Visión a largo plazo: un sistema que automatiza, o convierte en una secuencia de pasos e instrucciones para Claude Code, el proceso de producir videos y Shorts de YouTube sobre temas que la investigación muestre con potencial.
-- Estado: fase de diseño. Idioma de los videos: español, provisional. Nicho: #4 Historia (decidido el 2026-11-03). Formato: largo de 8-12 min con imágenes fijas y voz propia (ver "Decisiones"). Todavía no hay código ni stack definidos: no los asumas; si una tarea depende de ellos, pregunta o declara el supuesto.
+- Estado: fase 0 cerrada; fase 1 con plan aceptado el 2026-11-05 y sin empezar. Idioma de los videos: español, provisional. Nicho: #4 Historia (decidido el 2026-11-03). Formato: largo de 8-12 min con imágenes fijas y voz propia (ver "Decisiones"). El único código es `Info-youtube/Script.py`, de toma de datos. El stack de producción sigue sin definir, salvo CapCut como editor: no lo asumas; si una tarea depende de él, pregunta o declara el supuesto.
 - Idioma de trabajo con el usuario: español.
 
 ## Para retomar el trabajo
@@ -121,3 +121,13 @@ Arquitectura de carpetas (confirmada el 2026-11-05) y orden de fases: ver `PLAN.
 - Editor de la fase 1: **CapCut**. Costo y condiciones [volátil]: reverificar al empezar.
 - Carpetas confirmadas: `tema/`, `guion/`, `produccion/`, `publicar/` y `metricas/`.
 - Pasos de producción, tabla de registro y lista de revisión: aceptados (ver `PLAN.md`).
+
+### 2026-11-08 — Fase 1: qué pasa si el hueco de Historia baja a 1
+- Regla fijada antes de ver el resultado: si la revisión de la hipótesis baja el hueco a 1 y #4 queda dudoso, el nicho se reabre **al cerrar la fase 1**, sin esperar a N = 15.
+- Los 3-5 videos de la fase 1 se hacen igual, porque sus datos de tiempo y costo sirven con cualquier nicho.
+
+### 2026-11-08 — Fase 1: copia de seguridad de videos y audio
+- Destino: disco externo o USB. Protege si falla el disco del PC; no protege si se pierden ambos a la vez (por ejemplo, por robo o incendio).
+- Qué incluye: audio (`*.wav`, `*.mp3`), imágenes creadas, proyecto de CapCut y video final (`*.mp4`).
+- Cuándo: a mano, en cada video, tras el paso 6 (grabar la voz) y tras el paso 7 (exportar).
+- Sin automatizar: el usuario casi nunca hace copias a mano, así que primero se crea el hábito dentro del proceso de cada video.

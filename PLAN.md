@@ -1,6 +1,6 @@
 # PLAN: estado del proyecto
 
-Última actualización: 2026-11-05. Las decisiones tomadas están en `CLAUDE.md` (sección "Decisiones"); este archivo guarda el estado y lo que sigue.
+Última actualización: 2026-11-08. Las decisiones tomadas están en `CLAUDE.md` (sección "Decisiones"); este archivo guarda el estado y lo que sigue.
 
 ## Estado actual
 - **Fase 0 cerrada (2026-11-03).** Nicho: #4 Historia · ES. Formato: largo de 8-12 min, imágenes fijas y voz propia. Idioma provisional: español. Todo se revisa en N = 15.
@@ -54,7 +54,7 @@ Se hace un video completo, se revisa el registro y solo después se empieza el s
 4. Clasificar los 25 videos de #4 de `Info-youtube/datos_youtube.csv` y recalcular la mediana sin los que no sean comparables. Si queda casi sin muestra, no hay base para esperar 8.056 vistas.
 5. Comparar los resultados de los videos publicados con esa mediana corregida.
 
-El resultado no cambia el nicho ahora: se usa en la revisión de N = 15. Límites: la clasificación es subjetiva, la muestra es pequeña y 3-5 videos de un canal nuevo no confirman la hipótesis.
+El resultado no cambia el nicho antes de la fase 1: los 3-5 videos se hacen igual, porque sus datos de tiempo y costo sirven con cualquier nicho. Si el hueco baja a 1 y #4 queda dudoso, el nicho se reabre **al cerrar la fase 1**, sin esperar a N = 15 (regla fijada el 2026-11-08, antes de ver el resultado). Si el hueco queda en 2 o 3, el resultado se usa en la revisión de N = 15. Límites: la clasificación es subjetiva, la muestra es pequeña y 3-5 videos de un canal nuevo no confirman la hipótesis.
 
 ### Pasos de un video
 | # | Paso | Resultado | Carpeta |
@@ -103,8 +103,8 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 - Solo fase 2: restricción a "privado" en subidas por API y licencia de Remotion.
 
 ## Tareas de mantenimiento pendientes (las hace el usuario)
-- **Guardar un `requirements.txt`** en `Info-youtube/`. `.venv/` no se versiona, y sin esa lista no se puede rehacer el entorno del script.
-- **Definir una copia de seguridad de videos y audio** antes del primer video. `.gitignore` deja fuera `*.mp4`, `*.wav` y `*.mp3`, así que Git no los protege.
+- **`requirements.txt`: hecho (2026-11-08).** Para regenerarlo, usa `Info-youtube\.venv\bin\python.exe -m pip freeze`: este `.venv` usa `bin\`, no `Scripts\`.
+- **Copia de seguridad: definida (2026-11-08; ver "Decisiones" de `CLAUDE.md`).** Se hace a mano en un disco externo o USB, tras el paso 6 (grabar la voz) y tras el paso 7 (exportar). `.gitignore` deja fuera `*.mp4`, `*.wav` y `*.mp3`, así que Git no los protege. Antes del primer video: tener listo el disco y localizar dónde guarda CapCut sus proyectos.
 
 ## Preguntas abiertas
 - Punto de revisión del nicho: **N = 15 videos publicados** (decidido el 2026-11-01). Sin confirmar por el usuario: si es un único punto de revisión que juzga a la vez costo, proceso y nicho.
