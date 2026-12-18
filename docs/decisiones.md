@@ -114,3 +114,11 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
   2. Antes de publicar, verificar en [F2, F13] si una narración TTS obliga a declarar contenido sintético.
   3. El paso 9 sigue exigiendo que el usuario lea el guion contra la ficha del tema.
   4. El paso 6 pasa a ser "generar y revisar la voz": escuchar todo el audio y corregir pronunciaciones.
+
+### 2026-12-17 — Fase 1: voz (cambio de motor)
+- La narración pasa de **Kokoro** a **Gemini 3.8 Flash TTS** (`gemini-3.8-flash-tts`, API de Google), voz `Charon`. Sustituye al motor de la decisión del 2026-12-13; el resto de esa decisión sigue vigente. Provisional; se revisa al cerrar la fase 1 o en N = 15.
+- Razón del usuario: tras escuchar guion-001 completo con ambos motores (`produccion/prueba-gemini-001/v2` frente a `produccion/voz-001/v1`), prefiere Gemini. La prueba de 3 párrafos repetidos (`v1`) sonó consistente entre llamadas. El usuario revisó el audio completo (nombres y cifras) y lo da por correcto: condición 4 del 2026-12-13 cumplida para guion-001.
+- Alternativa descartada: seguir con Kokoro (local, gratis y reproducible, pero el usuario prefiere cómo suena Gemini).
+- Datos verificados el 2026-12-16/17 [volátil]: nivel gratuito de 3 llamadas/min y 10/día (AI Studio); en ese nivel Google usa los textos para mejorar sus productos. Pago: $9 por 1M tokens de audio hasta 2026-12-31 y $18 desde 2027-01-01 (25 tokens/s), unos $0,27 por video de 10-11 min. Máximo ~11 min de audio por llamada.
+- Forma de uso: una llamada por sección del guion (7 en guion-001), para caber en el nivel gratuito.
+- Costes aceptados: dependencia de un servicio externo; el audio no es reproducible igual en otra ejecución, así que el audio de cada video se genera y se cierra de una vez (decisión del usuario); no hay diccionario de pronunciación, así que los errores se corrigen en el texto del guion.

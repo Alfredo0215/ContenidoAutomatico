@@ -45,26 +45,39 @@ def sintetizar(cliente, texto):
 
 
 def main():
-    if len(sys.argv) not in (2, 3):
-        sys.exit("Uso: python produccion/prueba_gemini.py 001 [num_secciones]")
+    if len(sys.argv) not in (2, 3, 4):
+        sys.exit("Uso: python produccion/prueba_gemini.py 001 [num_secciones] [vN para continuar]")
     numero = sys.argv[1]
-    limite = int(sys.argv[2]) if len(sys.argv) == 3 else None
+    limite = int(sys.argv[2]) if len(sys.argv) >= 3 else None
+    carpeta_voz = RAIZ / "produccion" / f"prueba-gemini-{numero}"
 
     # Leer primero: si el guion no existe, falla antes de crear carpetas.
     secciones = por_seccion(leer_parrafos(RAIZ / "guion" / f"guion-{numero}.md"))[:limite]
     cliente = genai.Client(http_options={"api_version": "v1beta"})  # lee GEMINI_API_KEY
-    salida = siguiente_version(RAIZ / "produccion" / f"prueba-gemini-{numero}")
-    salida.mkdir(parents=True)
+    if len(sys.argv) == 4:
+        salida = carpeta_voz / sys.argv[3]  # continuar: reutiliza las secciones que ya existan
+        if not salida.exists():
+            sys.exit(f"No existe {salida}")
+    else:
+        salida = siguiente_version(carpeta_voz)
+        salida.mkdir(parents=True)
 
-    todo = []
+    todo, llamadas = [], 0
     for i, (seccion, texto) in enumerate(secciones):
+        archivo = salida / f"s{seccion}.wav"
+        if archivo.exists():
+            audio, frecuencia = sf.read(archivo, dtype="float32")
+            print(f"s{seccion}.wav ya existe: se reutiliza")
+        else:
+            if llamadas > 0:
+                time.sleep(ESPERA)
+            audio, frecuencia = sintetizar(cliente, texto)
+            sf.write(archivo, audio, frecuencia)
+            llamadas += 1
+            print(f"s{seccion}.wav ({len(audio) / frecuencia:.0f} s) <-", texto[:60])
         if i > 0:
-            time.sleep(ESPERA)
             todo.append(np.zeros(int(frecuencia * PAUSA_SECCION), dtype=np.float32))
-        audio, frecuencia = sintetizar(cliente, texto)
-        sf.write(salida / f"s{seccion}.wav", audio, frecuencia)
         todo.append(audio)
-        print(f"s{seccion}.wav ({len(audio) / frecuencia:.0f} s) <-", texto[:60])
 
     sf.write(salida / f"narracion-{numero}.wav", np.concatenate(todo), frecuencia)
     (salida / "ajustes.txt").write_text(
@@ -72,7 +85,7 @@ def main():
         f"estilo: {ESTILO}\npausa entre secciones: {PAUSA_SECCION}\n"
         "pausas entre parrafos: las decide el modelo (linea en blanco)\n",
         encoding="utf-8")
-    print("Guardado en", salida)
+    print(f"Guardado en {salida} ({llamadas} llamadas)")
 
 
 if __name__ == "__main__":

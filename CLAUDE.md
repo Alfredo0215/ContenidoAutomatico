@@ -4,7 +4,7 @@
 
 ## Qué es este proyecto
 - Visión a largo plazo: un sistema que automatiza, o convierte en una secuencia de pasos e instrucciones para Claude Code, el proceso de producir videos y Shorts de YouTube sobre temas que la investigación muestre con potencial.
-- Estado del proyecto y siguiente paso: ver `PLAN.md`. El código: `Info-youtube/Script.py` (toma de datos) y `produccion/narrar.py` (voz con Kokoro; entorno propio `produccion\.venv` con Python 3.12). El stack de producción sigue sin definir, salvo CapCut como editor y Kokoro como voz (provisional): no lo asumas; si una tarea depende de él, pregunta o declara el supuesto.
+- Estado del proyecto y siguiente paso: ver `PLAN.md`. El código: `Info-youtube/Script.py` (toma de datos), `produccion/prueba_gemini.py` (voz con Gemini TTS) y `produccion/narrar.py` (voz con Kokoro, pendiente de migrar); entorno propio `produccion\.venv` con Python 3.12. El stack de producción sigue sin definir, salvo CapCut como editor y Gemini TTS como voz (provisional): no lo asumas; si una tarea depende de él, pregunta o declara el supuesto.
 - Idioma de trabajo con el usuario: español.
 
 ## Para retomar el trabajo
@@ -72,7 +72,7 @@ Arquitectura de carpetas (confirmada el 2026-11-05) y orden de fases: ver `PLAN.
 Resumen de lo que sigue en vigor. Historial completo, con fechas y razones: `docs/decisiones.md`.
 - **Nicho:** #4 Historia (2026-11-03). Reservas: #2 Divulgación, #10-es y #9-es. Filosofía medida y no adoptada (2026-12-12).
 - **Idioma de los videos:** español, provisional (2026-11-02).
-- **Formato de la fase 1:** solo largos de 8-12 min, imágenes fijas y voz sintética con Kokoro, provisional (2026-12-13; antes voz propia); sin Shorts (2026-11-03). Condiciones obligatorias: las imágenes explican y no decoran; la estructura cambia entre videos; mover la cámara no cuenta como variación. Rostro solo si la idea lo justifica.
+- **Formato de la fase 1:** solo largos de 8-12 min, imágenes fijas y voz sintética con Gemini 3.8 Flash TTS (voz `Charon`, una llamada por sección), provisional (2026-12-17; antes Kokoro desde 2026-12-13 y voz propia); el audio de cada video se genera y se cierra de una vez; sin Shorts (2026-11-03). Condiciones obligatorias: las imágenes explican y no decoran; la estructura cambia entre videos; mover la cámara no cuenta como variación. Rostro solo si la idea lo justifica.
 - **Temas excluidos del primer canal:** salud, finanzas, temas legales y política. El filtro A se aplica al guion que escribe la IA, sin importar quién lo lea (regla interna, más estricta que la de YouTube).
 - **Fase 1:** 3-5 videos que se publican; editor CapCut (costo [volátil]); carpetas `tema/`, `guion/`, `produccion/`, `publicar/` y `metricas/`.
 - **Copia de seguridad:** a mano en disco externo o USB, tras el paso 6 (voz) y tras el paso 7 (exportar); incluye audio, imágenes, proyecto de CapCut y video final.

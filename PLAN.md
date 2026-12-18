@@ -1,12 +1,12 @@
 # PLAN: estado del proyecto
 
-Última actualización: 2026-12-15. Las decisiones vigentes están resumidas en `CLAUDE.md` ("Decisiones vigentes") y el historial completo en `docs/decisiones.md`; este archivo guarda el estado y lo que sigue.
+Última actualización: 2026-12-17. Las decisiones vigentes están resumidas en `CLAUDE.md` ("Decisiones vigentes") y el historial completo en `docs/decisiones.md`; este archivo guarda el estado y lo que sigue.
 
 ## Estado actual
 - **Fase 0 cerrada (2026-11-03).**
 - **Fase 1: plan aceptado (2026-11-05), video 001 en curso (paso 3).** Producir y publicar 3-5 videos casi a mano, anotando tiempo y costo de cada paso.
 - **Siguiente acción: el usuario corrige el borrador v1 de `guion/guion-001.md` y cierra el paso 3** (ver "Siguiente paso").
-- Código del proyecto: `Info-youtube/Script.py` (toma de datos del paso 4) y `produccion/narrar.py` (paso 6, voz con Kokoro). `produccion\.venv` está creado con Python 3.12.10 y kokoro 0.9.4 (comprobado el 2026-12-15). La lectura del guion está probada (37 párrafos en guion-001); la generación de audio aún no se ha ejecutado. Kokoro exige Python `<3.13`, y el Python de MSYS2 no sirve para torch.
+- Código del proyecto: `Info-youtube/Script.py` (toma de datos del paso 4), `produccion/prueba_gemini.py` (paso 6, voz con Gemini; el que se usa) y `produccion/narrar.py` (Kokoro; queda hasta la migración). Uso: `produccion\.venv\Scripts\python produccion\prueba_gemini.py 001 [num_secciones] [vN para continuar]`; necesita la variable `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; un guion = 1 llamada por sección.
 
 ## Fases
 | Fase | Qué es | Criterio de aceptación |
@@ -24,7 +24,7 @@ Carpetas confirmadas por el usuario (2026-11-05). Un solo proyecto con etapas in
 ```
 tema/       → tema-NNN.md (ángulo, fuentes, por qué este tema)
 guion/      → guion-NNN.md
-produccion/ → video-NNN.mp4 · narrar.py + .venv/ (Python 3.12) · voz-NNN/ (un .wav por párrafo y narracion-NNN.wav)
+produccion/ → video-NNN.mp4 · prueba_gemini.py, narrar.py + .venv/ (Python 3.12) · prueba-gemini-NNN/vN/ (un .wav por sección y narracion-NNN.wav)
 publicar/   → revisión humana + subida
 metricas/   → registro-NNN.md (tiempo y costo por paso, y resultados a 7 y 28 días)
 ```
@@ -40,7 +40,8 @@ Por qué: las etapas comparten datos (no son dos programas), y separarlas por ar
 Pendientes que se resuelven antes del paso indicado (no bloquean el inicio):
 - Antes del paso 4: elegir dónde buscar imágenes.
 - Antes del paso 5: elegir herramienta de mapas y gráficos.
-- Antes del paso 6: prueba de voz. Ejecutar `produccion\.venv\Scripts\python produccion\narrar.py 001` desde la raíz y escuchar `s2-p05.wav` (cifras), algún párrafo con nombres (Tambora, Franzini) y el de 120 palabras de la sección 5. Si no convence, se reabre la decisión (`docs/decisiones.md`, 2026-12-13). Tener listo el disco o USB de la copia de seguridad.
+- Paso 6 (voz): prueba hecha y motor decidido (Gemini, 2026-12-17). `produccion/prueba-gemini-001/v2` está hecho con el borrador v1 del guion; si el paso 3 cambia el texto, se regenera entero con `prueba_gemini.py 001` (7 llamadas) y se cierra de una vez. Después: copia de seguridad en disco o USB.
+- Migración (fase D del plan de voz): pasar la síntesis de Gemini a `narrar.py` y retirar Kokoro. Claude propone el código; se hace cuando el usuario lo pida, no bloquea el video 001.
 - Antes del paso 7: reverificar costo y condiciones de CapCut [volátil] y localizar dónde guarda sus proyectos.
 
 Notas que siguen vigentes:
@@ -62,7 +63,7 @@ Se hace un video completo hasta el paso 10 (publicado), se revisa el registro y 
 | 3 | Escribir el guion (unas 1.000-1.800 palabras [Inferencia]; medir el ritmo real al grabar) | `guion-NNN.md` | `guion/` |
 | 4 | Planear las imágenes y verificar derechos | Lista: imagen, qué explica, origen, licencia | `produccion/` |
 | 5 | Crear mapas, líneas de tiempo y diagramas | Imágenes | `produccion/` |
-| 6 | Generar la voz con Kokoro y escucharla entera (pronunciación de nombres y cifras) | Audio | `produccion/` |
+| 6 | Generar la voz con Gemini TTS, escucharla entera (nombres y cifras) y cerrarla de una vez | Audio | `produccion/` |
 | 7 | Editar y exportar con CapCut | `video-NNN.mp4` | `produccion/` |
 | 8 | Título, miniatura y descripción con fuentes | Ficha de subida | `publicar/` |
 | 9 | **Revisión humana** con la lista de abajo | Aprobado o corregir | `publicar/` |
@@ -85,7 +86,7 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 - Editor: CapCut, gratis para edición manual según `02-panorama.md` [volátil]: reverificar al empezar.
 - Descript (~US$24/mes [volátil]): solo si el registro muestra que la edición es el paso más lento.
 - AS Video Studio: no encaja [Inferencia]; impone animación narrada y voz de Cartesia.
-- Voz: Kokoro-82M, local, licencia Apache-2.0 (verificado el 2026-12-13). Es provisional y la calidad en español aún no está probada.
+- Voz: Gemini 3.8 Flash TTS, voz `Charon`, por API (2026-12-17; antes Kokoro-82M). Precio y límites [volátil]: reverificar antes de pagar o si falla una ejecución.
 - Sin evaluar: creación de mapas y gráficos, y bancos de imágenes.
 
 ### Lista de revisión antes de publicar
@@ -95,7 +96,7 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 - [ ] Regla 1: el ángulo o la investigación se distingue de los demás videos.
 - [ ] Regla 3: cada imagen o audio ajeno tiene los derechos verificados y anotados. Una obra antigua puede ser libre, pero la foto o el escaneo pueden tener su propia licencia.
 - [ ] Regla 4: si hay imágenes realistas generadas con IA de personas, lugares o eventos, se declara como contenido sintético al subir. Las claramente ilustrativas no lo exigen [F2, F13].
-- [ ] Regla 4 (voz): comprobado en [F2, F13] si la narración con Kokoro obliga a declarar contenido sintético, y aplicado.
+- [ ] Regla 4 (voz): comprobado en [F2, F13] si la narración con TTS (Gemini) obliga a declarar contenido sintético, y aplicado.
 - [ ] Regla 5: el usuario aprueba el video antes de publicarlo.
 
 ### Puntos abiertos según la fase
@@ -111,7 +112,7 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 ## Preguntas abiertas
 - Punto de revisión del nicho: **N = 15 videos publicados** (decidido el 2026-11-01). Sin confirmar por el usuario: si es un único punto de revisión que juzga a la vez costo, proceso y nicho.
 - Métricas de N = 15 y valor que obliga a cambiar de nicho: se definen **al cerrar la fase 1**, con datos reales de tiempo y costo. No resolverlo antes.
-- Formato: **decidido** (2026-11-03): largo de 8-12 min, imágenes fijas y voz propia, sin Shorts en la fase 1 (ver `docs/decisiones.md`).
+- Formato: **decidido** (2026-11-03): largo de 8-12 min, imágenes fijas y voz sintética (Gemini desde 2026-12-17), sin Shorts en la fase 1 (ver `docs/decisiones.md`).
 - Arquitectura: carpetas **confirmadas** (2026-11-05). Se prueban al usarlas en la fase 1.
 - En la revisión de N = 15 hay que volver a mirar que Historia sigue sin una vista esperada medida. Si entonces se compara con otro nicho, falta aplicar a #2 la misma corrección de canales que a #4.
 - Presupuesto mensual: sin fijar. La prueba de rentabilidad ya se hizo y supuso $0 por video en la fase 1. Falta que el usuario decida si lo fija con el registro de costos real.
