@@ -1,6 +1,6 @@
 # Criterios para elegir nicho (Fase 0)
 
-Fecha: 2026-11-01. Resumen decidido en `CLAUDE.md` > "Decisiones". Aquí está el detalle.
+Fecha: 2026-11-01. Resumen decidido en `docs/decisiones.md`. Aquí está el detalle.
 Las cifras del dossier se citan con [Fn]; no se copian sus explicaciones.
 
 ## Proceso

@@ -1,0 +1,6 @@
+guion: 001
+parrafos: 37
+voz: em_alex
+velocidad: 1.0
+acento: es-419
+pausas (frase/parrafo/seccion): 0.3/0.7/1.2

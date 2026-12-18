@@ -455,6 +455,7 @@ Candidatos: #2, #4, #7, #9-es y #10-es, todos en español. Pesos: ingresos ×3, 
 - Ingresos: #2 Education & Science $10,22; #10-es Transport $5,69 (7 canales); #7 Gadgets & Tech $2,33 [Hecho][AIR-nichos]. #9-es puede caer en Education o en Transport [Hipótesis]. #4: ver la sección siguiente.
 - Costo [Inferencia]: #2 y #4 tienen muchas imágenes libres (NASA, diagramas propios; grabados, mapas, PARES). Las capturas de software y las fotos de obras o de aviones suelen tener derechos.
 - [Inferencia] **Ningún nicho pasa la tabla sin marca.** #4 es el único que puede no ser dudoso, y depende de su RPM.
+- **Actualización 2026-11-08:** tras revisar los canales (ver `docs/analisis/hipotesis-historia.md`), el hueco de #4 baja de 3 a **2** y su total pasa de 18-24 a **16-22**. Las tablas de arriba conservan el valor del 2026-11-02.
 
 ### RPM de #4 Historia
 Se hicieron 5 consultas (3 búsquedas y 2 páginas leídas):
@@ -485,7 +486,7 @@ Se hicieron 5 consultas (3 búsquedas y 2 páginas leídas):
 - `subscriberCount` llega redondeado a 3 cifras significativas.
 - Los cortes de 100k vistas, 50k suscriptores y fecha los propuso Claude; no salen del dossier. El dossier advierte que no hay evidencia independiente de que el método de outliers funcione.
 - Los temas los eligió Claude.
-- [Hipótesis] Los canales pequeños que cuentan como hueco podrían ser canales de producción masiva con IA. Ejemplo: Secretos del Pasado, 883k vistas con 21,7k suscriptores. Si lo son, el puntaje de hueco de Historia estaría inflado: mediría el patrón que la política de YouTube no monetiza, no un hueco para un canal con aporte propio. No se comprobó.
+- [Hipótesis] Los canales pequeños que cuentan como hueco podrían ser canales de producción masiva con IA. Ejemplo: Secretos del Pasado, 883k vistas con 21,7k suscriptores. Si lo son, el puntaje de hueco de Historia estaría inflado: mediría el patrón que la política de YouTube no monetiza, no un hueco para un canal con aporte propio. Comprobado el 2026-11-08 con revisión manual: Secretos del Pasado no es comparable y Crónicas en Documental sí (ver `docs/analisis/hipotesis-historia.md`).
 
 ### Finalistas para el paso 5
 **#4 Historia y #2 Divulgación científica.**
@@ -502,7 +503,7 @@ Se hicieron 5 consultas (3 búsquedas y 2 páginas leídas):
 
 ## Nota sobre N (punto de revisión del nicho)
 
-N es el número de videos publicados tras el cual decides si sigues con el nicho. **Decidido el 2026-11-01: N = 15** (registrado en "Decisiones" de `CLAUDE.md`). Falta definir qué métricas se miran en ese punto y qué valor obliga a cambiar de nicho (ver `PLAN.md`). Lo que sigue es el razonamiento que llevó a ese valor.
+N es el número de videos publicados tras el cual decides si sigues con el nicho. **Decidido el 2026-11-01: N = 15** (registrado en `docs/decisiones.md`). Falta definir qué métricas se miran en ese punto y qué valor obliga a cambiar de nicho (ver `PLAN.md`). Lo que sigue es el razonamiento que llevó a ese valor.
 
 ### De qué depende
 

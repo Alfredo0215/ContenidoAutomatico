@@ -9,19 +9,12 @@ API = "https://www.googleapis.com/youtube/v3"
 KEY = os.environ["YOUTUBE_API_KEY"]  # la clave nunca va en el código
 HOY = date.today().isoformat()  # fecha de la consulta, p. ej. "2026-11-02"
 
-BUSQUEDAS = {
-    "#2": ["ondas gravitacionales LIGO", "AlphaFold proteínas", "cráter Chicxulub iridio",
-           "telescopio James Webb", "CRISPR Mojica"],
-    "#4": ["mecanismo de Anticitera", "origen peste negra ADN", "Göbekli Tepe",
-           "1816 año sin verano", "Atlas catalán Cresques"],
-    "#7": ["Log4Shell log4j", "caída CrowdStrike 2024", "estudio METR IA programadores",
-           "cómo funcionan los transformers GPT", "AlphaGo cómo funciona"],
-    "#9-es": ["ampliación canal de Panamá esclusas", "variante de Pajares",
-              "hormigón romano por qué dura", "puente de Tacoma Narrows",
-              "acueducto de Segovia cómo se construyó"],
-    "#10-es": ["vuelo 447 Air France", "accidente Spanair JK5022", "Talgo rodadura desplazable",
-               "por qué el ancho ibérico", "colapso Línea 12 metro CDMX"],
-}
+BUSQUEDAS = {                                                                                                                                                                                                                                                
+     "#4": ["1816 año sin verano", "tornaviaje Urdaneta",                                                                                                                                                                                                     
+            "expedición geodésica Quito Jorge Juan",                                                                                                                                                                                                          
+            "quipu incas cómo funciona", "inundación Ciudad de México 1629",                                                                                                                                                                                  
+            "mecanismo de Anticitera", "Göbekli Tepe"],                                                                                                                                                                                                       
+ }
 
 
 def get(recurso, **params):
@@ -79,7 +72,7 @@ for nicho, consultas in BUSQUEDAS.items():
             })
 
 # utf-8-sig: Excel lee bien las tildes
-with open("datos_youtube.csv", "w", newline="", encoding="utf-8-sig") as f:
+with open("temas_medidos.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=filas[0].keys())
     w.writeheader()
     w.writerows(filas)

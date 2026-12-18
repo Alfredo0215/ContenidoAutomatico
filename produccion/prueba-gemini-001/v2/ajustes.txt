@@ -1,0 +1,7 @@
+guion: 001
+secciones: 2
+modelo: gemini-3.8-flash-tts
+voz: Charon
+estilo: Narrador de documental de historia. Español latinoamericano neutro, tono sereno y claro, ritmo pausado.
+pausa entre secciones: 1.2
+pausas entre parrafos: las decide el modelo (linea en blanco)
