@@ -2,7 +2,7 @@
 
 Fecha: 2026-11-03. Finalistas: #4 Historia · ES y #2 Divulgación científica · ES. Todas las cifras de RPM son [volátil] y de terceros (ver `nichos-candidatos.md`, "Cómo leer las cifras").
 
-> **Nota del 2026-11-08:** la mediana de #4 (8.056 vistas) ya no se sostiene tras la revisión de canales: de sus 7 videos, solo 1 es de un canal comparable (ver `PLAN.md`). Por eso pierden apoyo la victoria de #4 sobre #2 y el cálculo de "unos 15 videos" para llegar a 120.000 vistas. A #2 no se le aplicó esta corrección, así que esto no indica que #2 sea mejor. Las tablas de abajo se conservan como registro de su fecha.
+> **Nota del 2026-11-08:** la mediana de #4 (8.056 vistas) ya no se sostiene tras la revisión de canales: de sus 7 videos, solo 1 es de un canal comparable (ver `docs/analisis/hipotesis-historia.md`). Por eso pierden apoyo la victoria de #4 sobre #2 y el cálculo de "unos 15 videos" para llegar a 120.000 vistas. A #2 no se le aplicó esta corrección, así que esto no indica que #2 sea mejor. Las tablas de abajo se conservan como registro de su fecha.
 
 ## Regla de desempate (fijada antes de calcular)
 Decisión del usuario (2026-11-03): si la prueba no separa a los nichos, gana el que tenga mejor pago por hora en el **peor escenario**: RPM bajo, audiencia "como México" y 20 h por video.
@@ -50,4 +50,5 @@ Con el máximo en lugar de la mediana, #4 llega a cientos de dólares por video,
 - **Sesgo de la búsqueda:** la API ordena por relevancia, que tiende a mostrar videos con éxito. Es probable que las medianas estén sobreestimadas [Inferencia].
 - **Canales que no son comparables:** el Museo Arqueológico Nacional (#4) y el Planetario de Madrid (#2) son instituciones, no creadores. Algunos canales de #4 parecen de misterio o de IA en masa ("El Archivo Tartario", "ChronoVerse AI", y la hipótesis sobre Secretos del Pasado del paso 4). Si su audiencia es de contenido de misterio, la mediana de #4 no representa al formato del proyecto [Hipótesis, no comprobado].
 - **Mezcla de audiencia desconocida:** "España" y "México" son escenarios, no una predicción.
-- Duración asumida: 10 min (el formato no está decidido).
+- Duración asumida: 10 min (el formato de 8-12 min se decidió ese mismo día).
+- **Supuestos que cambiaron después:** la voz es Gemini TTS y los planos se animan por código, no son voz propia ni imágenes fijas. El costo en dinero sigue en $0 mientras se use el nivel gratuito [volátil].

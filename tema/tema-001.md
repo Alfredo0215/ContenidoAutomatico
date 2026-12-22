@@ -44,7 +44,7 @@ Opinión de Claude (no es un dato): **A**, usando B y C como material dentro del
 - **Afirmaciones de la competencia que NO repetimos sin fuente:** "cerca de 3 grados" para todo el planeta (las estimaciones para el hemisferio norte que cita Trigo et al. van de −0,4 a −1,0 °C; −3 °C es una cifra regional de Europa); la hambruna de la patata en Irlanda, el cólera de Bengala y el opio de Yunnan como consecuencias (no verificado); "supervolcanes" (sin verificar si el Tambora entra en esa categoría).
 
 ## Fuentes iniciales
-Las encontré en buscadores y vi solo resúmenes y fichas. Ninguna está leída completa: se verifican en el paso 2.
+Leídas en el paso 2: Schurer, Trigo, Zerefos y Barquín Gil. Las otras tres (Luterbacher y Pfister, Brönnimann y Krämer, y AEMET) no se leyeron y no sostienen ningún dato del guion.
 
 | Fuente | Tipo | Idioma | Qué aporta | Acceso |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Autores: C. S. Zerefos, Gerogiannis, Balis, S. C. Zerefos y Kazantzidis. *Atmos.
 - **La explicación del autor no es el clima:** atribuye la caída de 1816-1822 al fin de las guerras napoleónicas, a nuevas tierras de cultivo, a la pérdida del Imperio y quizá a la menor presión de población tras la crisis demográfica de 1804-1814.
 - **Para el guion:** refuerza el "solo en parte": el impacto no fue igual en todas partes (lo mismo dicen Luterbacher y Pfister). Trigo et al. sí hablan de precios altos a finales de 1817 en Cataluña, por la sequía; local frente a nacional, no se contradicen.
 
-## Imágenes que explican (8 candidatas)
+## Imágenes que explican (10 candidatas)
 | # | Imagen | Qué explica | Origen probable | Licencia probable |
 |---|---|---|---|---|
 | 1 | Mapa: Sumbawa (Indonesia) y Europa, con la distancia | Que un volcán al otro lado del mundo afectara a Europa | Propio, sobre una base de Natural Earth | Natural Earth es de dominio público [verificar] |
@@ -113,12 +113,12 @@ Autores: C. S. Zerefos, Gerogiannis, Balis, S. C. Zerefos y Kazantzidis. *Atmos.
 | 8 | Precio nacional del trigo en España, 1815-1820 | Que en España el precio no se disparó tras 1816: el impacto fue desigual | Propio, con los datos del anexo 3 de Barquín Gil 1999 | Datos citados; se rehace el gráfico |
 | 9 | Citas de época sobre fondo de mapa (Braga, Barcelona, Mallorca) | Cómo se vivió el frío, con testimonios fechados | Propio; texto traducido de las citas que reproduce Trigo et al. | Citas breves con fuente [verificar el uso de citas] |
 
-Conclusión: el tema encaja con el formato de imágenes fijas. Las 10 imágenes son propias o salen de datos citables; la 7 depende de encontrar una foto del cuadro con licencia utilizable.
+Conclusión: el tema encaja con imágenes que explican. Las 10 imágenes son propias o salen de datos citables; la 7 depende de encontrar una foto del cuadro con licencia utilizable.
 
 ## Riesgos
 - **Regla del guion (filtro A):** el número de muertos y la hambruna no van ni en el título ni en la apertura.
 - **Caer en el misterio:** el tema atrae títulos como "el sol desapareció" o "el colapso que nadie explica". El ángulo A va justo en contra, pero el título y la miniatura tienen que mantenerlo.
-- **Tópico repetido:** Mary Shelley y *Frankenstein* (1816) salen en casi todos los videos del tema [Inferencia, sin comprobar]. Si se usa, que no sea el gancho.
+- **Tópico repetido:** Mary Shelley y *Frankenstein* (1816) salen en los dos videos más vistos (comprobado el 2026-12-12). Si se usa, que no sea el gancho.
 - **Derechos (regla 3):** las fotos de cuadros y las figuras de artículos se verifican una por una en el paso 4.
 - **Regla 4:** no se prevén imágenes realistas generadas con IA. Si se añaden, hay que declararlas como contenido sintético.
 
@@ -126,4 +126,4 @@ Conclusión: el tema encaja con el formato de imágenes fijas. Las 10 imágenes 
 - **México o Nueva España en 1816:** dos búsquedas (2026-12-12) sin ningún estudio sobre 1816. Lo más cercano: Florescano, *Precios del maíz y crisis agrícolas en México 1708-1810* (termina antes), y un estudio de Xocotitlán sobre la crisis de 1809-1811 que revisa entierros de 1811-1816 (https://www.redalyc.org/journal/281/28171647001/28171647001.pdf, sin leer). Mientras no haya fuente, **el guion no dice nada sobre México en 1816**.
 
 ## Decisión
-**Sigue** con el ángulo reformulado. Leídos el 2026-12-12: Schurer et al. 2019, Trigo et al. 2009, Zerefos et al. 2007 y Barquín Gil 1999. Las tres fuentes nuevas refuerzan el "solo en parte": la lluvia en Iberia no siguió un patrón claro y en España el precio del trigo no se disparó. **Paso 2 cerrado el 2026-12-12:** anexo de Barquín comprobado por el usuario y diferencia con los dos videos más vistos confirmada. Siguiente: paso 3 (guion).
+**Sigue** con el ángulo reformulado. Leídos el 2026-12-12: Schurer et al. 2019, Trigo et al. 2009, Zerefos et al. 2007 y Barquín Gil 1999. Las tres fuentes nuevas refuerzan el "solo en parte": la lluvia en Iberia no siguió un patrón claro y en España el precio del trigo no se disparó. **Paso 2 cerrado el 2026-12-12:** anexo de Barquín comprobado por el usuario y diferencia con los dos videos más vistos confirmada.

@@ -36,7 +36,7 @@
 ### Render programático y agentes
 | Opción | Costo / licencia | Observaciones |
 |---|---|---|
-| Remotion + Claude Code | Licencia gratuita para individuos y empresas hasta 3 personas [F24, F26]; renders automatizados: US$0.01 por render, mínimo US$100/mes en el plan "Automators" [F25] [volátil] | Skills oficiales; el MCP de Remotion quedó deprecado a favor de las Agent Skills [F35] |
+| Remotion + Claude Code | Licencia gratuita para individuos y empresas hasta 3 personas [F24, F26]; una persona puede automatizar renders gratis, también con uso comercial [F39] [volátil]. Plan de pago "Automators": US$0.01 por render, mínimo US$100/mes [F25] [volátil] | Skills oficiales; el MCP de Remotion quedó deprecado a favor de las Agent Skills [F35] |
 
 ### Idea y validación
 | Opción | Qué ofrece | Sesgo |
@@ -49,7 +49,7 @@
 ## Costos y órdenes de magnitud
 - Video generativo: 30 s cuestan entre ~US$1.50 y ~US$12 según modelo. [Inferencia][F21, F22][volátil]
 - Voz: planes de US$5-22/mes en un proveedor de referencia. [Hecho][F36][volátil]
-- Render automatizado: US$0.01 por render con mínimo US$100/mes en el plan "Automators". [Hecho][F25][volátil]
+- Render automatizado con Remotion: gratis para una persona [Hecho][F39][volátil]; en el plan "Automators", US$0.01 por render con mínimo US$100/mes. [Hecho][F25][volátil]
 - Ingreso por 1.000 vistas: Shorts ≈ US$0.02-0.15; largo ≈ US$1.65-24.75 según nicho; CPM en español ≈ US$1.10-5.61 vs inglés ≈ US$13-20 (USD, estimaciones de terceros). [Inferencia][F17, F18, F19][volátil]
 - Magnitud del umbral: 8.000 horas son 480.000 minutos; con 5 minutos vistos de media harían falta unas 96.000 reproducciones en un año. Los 5 minutos son un supuesto ilustrativo. [Inferencia][F3]
 
@@ -80,7 +80,7 @@ Qué lo haría fracasar: presupuestar ingresos con el umbral de 4.000 horas, cua
 - Estado de la restricción a privado y la cuota de videos.insert (sección Restricciones; F5). [volátil]
 - Umbrales YPP, fechas y requisitos adicionales (Estado actual y Restricciones; F3, F4, F37). [volátil]
 - Precios de modelos de video y voz (Costos). [volátil]
-- Licencia de Remotion para renders automatizados (Render programático; F24, F25). [volátil]
+- Licencia de Remotion para renders automatizados (Render programático; F24, F25, F39). [volátil]
 - Categorías no monetizables y su redacción oficial (F1, F6, F7). [volátil]
 - Documentación de Analytics API para métricas de Shorts (F31). [volátil]
 - Reglas de divulgación y su aplicación (F2, F33). [volátil]

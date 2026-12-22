@@ -41,7 +41,9 @@ Fuente: https://recursos.skilio.com/instalar-as-video-studio/ (leída con WebFet
 - Hipótesis: comisión de hosting (exigir VPS y recomendar un plan medio-alto encaja con ello); contenido para el canal del autor; posible embudo hacia Skilio (no hay ofertas visibles en la página).
 
 ### Conclusión
-No instalar ahora. Reevaluarla **después** de elegir nicho y formato, porque impone animación narrada. Si el formato encaja y la prioridad es monetizar rápido, usarla; si interesa aprender, leer su repositorio como referencia.
+**Actualización 2026-12-22: descartada.** El proyecto ya produce animación narrada con código propio, así que el formato dejó de ser un motivo en contra. Quedan los demás: instalador como root, costo recurrente desconocido y dependencia de terceros.
+
+Conclusión original (2026-11-01): No instalar ahora. Reevaluarla **después** de elegir nicho y formato, porque impone animación narrada. Si el formato encaja y la prioridad es monetizar rápido, usarla; si interesa aprender, leer su repositorio como referencia.
 
 ### Pendiente de revisar antes de usarla
 - Licencia del repositorio.

@@ -1,5 +1,7 @@
 # Comparación con NotebookLM
 
+**Prueba cerrada el 2026-12-22:** el usuario prefirió el nuestro (ver `docs/decisiones.md`). La tabla del final no se rellenó.
+
 ## Pasos
 1. Crea un cuaderno nuevo y sube **solo** `fuente.md`. Con más fuentes la comparación no sería justa.
 2. Pon el idioma de salida en español (en los ajustes).

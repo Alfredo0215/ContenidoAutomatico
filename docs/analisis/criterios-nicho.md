@@ -62,9 +62,9 @@ Cálculo (supuestos propios):
 Implicación (inferencia): para un canal nuevo, la vía de horas con formato largo parece más alcanzable; además el largo concentra el ingreso por vista y los Shorts sirven para descubrimiento [F17, F18]. Los temas perennes ayudan porque siguen sumando horas dentro de la ventana.
 
 ## Supuestos implícitos
-- **Juzgar antes de producir:** todo son estimaciones; la decisión es provisional. Punto de revisión tras N videos: pendiente.
+- **Juzgar antes de producir:** todo son estimaciones; la decisión es provisional. Punto de revisión: N = 15 videos publicados.
 - **Sesgo de supervivencia:** solo se ven los canales que funcionaron.
 - **"Nicho + idioma":** el idioma cambia demanda, competencia e ingresos [F19, F20]; cada combinación es un candidato.
 - **"Nicho ganador objetivo" no existe del todo:** (1) es el mejor estimado, no un hecho; (2) lo que es atractivo para todos tiende a saturarse, y la validación por outliers falla en nichos saturados (heurísticas de `01-conocimiento.md`).
 - **Sin intereses personales:** el criterio humano para el ángulo de cada video se obtiene investigando, lo que cuesta tiempo por video.
-- **Canal sin rostro:** el debate de menor alcance es hipótesis [F9]. Con voz propia no hay contenido sintético que declarar por la voz [F2, F13]; el dossier no cubre si la voz compensa la falta de cara.
+- **Canal sin rostro:** el debate de menor alcance es hipótesis [F9]. La voz es sintética desde el 2026-12-13: si obliga a declarar contenido sintético [F2, F13] se comprueba antes de publicar (lista de revisión de `PLAN.md`).

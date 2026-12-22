@@ -1,6 +1,6 @@
 # Nichos candidatos (Fase 0, pasos 1-4: lista amplia, filtro A, filtro B y tabla con pesos)
 
-Fecha: 2026-11-01 (filtro B, tanda 2, y tabla con pesos: 2026-11-02). Criterios en `criterios-nicho.md`. Este archivo recoge la lista amplia, el filtro A, el filtro B (tandas 1 y 2) y la tabla con pesos. Todavía no incluye la prueba de rentabilidad.
+Fecha: 2026-11-01 (filtro B, tanda 2, y tabla con pesos: 2026-11-02). Criterios en `criterios-nicho.md`. Este archivo recoge la lista amplia, el filtro A, el filtro B (tandas 1 y 2) y la tabla con pesos. La prueba de rentabilidad está en `prueba-rentabilidad.md`. **Es historial de la fase 0:** el resultado vigente está en `docs/decisiones.md`.
 
 Restricción de formato para todos los candidatos: imágenes fijas, gráficos o diagramas + voz propia, formato largo.
 
@@ -63,7 +63,7 @@ Fecha: 2026-11-01. Definición en `criterios-nicho.md`. Las tres preguntas del f
 - **Dossier [Hecho][F6, F7]:** lo no monetizable son las **personas de IA** presentadas como expertas en temas sensibles. El tema en sí no está prohibido, y la lista de temas no es exhaustiva [F7].
 - **Criterio del proyecto (lo fijó el usuario el 2026-11-01):** P1 se evalúa sobre el **guion que escribe la IA**, sin importar quién lo lea. Si el guion aconseja en un tema sensible, cuenta como "IA experta" aunque lo narre una persona.
 - **Relación con la política:** [Hecho][F6, F7] La categoría del dossier habla de *personas de IA* presentadas como expertas. [Inferencia] YouTube evalúa el video publicado y no ve quién escribió el guion. Por eso este criterio es **más estricto que la política**: es una regla interna del proyecto, no una descripción de cómo actúa YouTube. Su ventaja es que se puede comprobar en la puerta de revisión humana, leyendo el guion antes de grabar.
-- **`criterios-nicho.md` [Opinión, no del dossier]:** descartar salud, finanzas, temas legales y política en el primer canal. **No es una decisión registrada en `CLAUDE.md`.** Por eso los candidatos afectados quedan "dudoso" y no "no pasa": eliminarlos depende de que adoptes esa opinión.
+- **`criterios-nicho.md` [Opinión, no del dossier]:** descartar salud, finanzas, temas legales y política en el primer canal. Cuando se escribió esta tabla no era una decisión; **se adoptó después** (ver `docs/decisiones.md`, 2026-11-01, "embudo de nichos"), y #13 y #14 quedaron descartados. Por eso aquí los candidatos afectados quedan "dudoso" y no "no pasa": eliminarlos depende de que adoptes esa opinión.
 
 ### Resultado por candidato
 
@@ -416,7 +416,7 @@ Se hace porque #10 pasó. Mismo método que la parte 1.
 Candidatos: #2, #4, #7, #9-es y #10-es, todos en español. Pesos: ingresos ×3, demanda ×2, hueco ×2, costo ×1 (máximo 24). Regla: un 1 en ingresos, demanda o hueco marca el nicho como **dudoso**.
 
 ### Método
-- **Demanda y hueco:** script del usuario con la YouTube Data API v3. Por tema: `search.list` (`q`, `type=video`, `maxResults=15`, `relevanceLanguage=es`); `videos.list` para vistas, fecha y duración; `channels.list` para suscriptores. Se quitan los videos de 3 min o menos (Shorts) y se quedan los 5 primeros por relevancia. Resultado: 124 filas (la búsqueda de Talgo devolvió 4). El script y el CSV están en `Info-youtube/` (`Script.py` y `datos_youtube.csv`).
+- **Demanda y hueco:** script del usuario con la YouTube Data API v3. Por tema: `search.list` (`q`, `type=video`, `maxResults=15`, `relevanceLanguage=es`); `videos.list` para vistas, fecha y duración; `channels.list` para suscriptores. Se quitan los videos de 3 min o menos (Shorts) y se quedan los 5 primeros por relevancia. Resultado: 124 filas (la búsqueda de Talgo devolvió 4). El CSV es `Info-youtube/datos_youtube.csv`. `Script.py` cambió después (otras búsquedas, 50 resultados y más columnas): ya no reproduce ese archivo.
 - **Temas:** 5 por nicho, tomados de las pruebas baratas del filtro B. Para llegar a 5 se añadieron: en #4, "1816 año sin verano" y "Atlas catalán" (de la lista de #3); en #7, "AlphaGo" (de la lista de #6); en #9-es, "acueducto de Segovia" (tema nuevo).
 - **Ingresos y costo:** con los datos de AIR de la lista amplia, sin búsquedas nuevas, salvo el RPM de historia (ver abajo).
 

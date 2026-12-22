@@ -3,7 +3,7 @@
 - **Estado:** cerrado el 2026-12-17 sin cambios respecto al borrador v1 (escrito por Claude el 2026-12-12, opción B). El usuario lo leyó y lo acepta tal cual para el piloto, con los puntos conocidos de la comparación con la ficha (ver `docs/decisiones.md`, 2026-12-17).
 - **Ángulo (aprobado):** "¿Fue culpa del volcán? Del frío, casi seguro; de la lluvia, solo en parte."
 - **Única fuente de datos:** `tema/tema-001.md`. Cada cifra está en la tabla "Datos y fuente" del final.
-- **Duración objetivo:** de 8 a 12 min. El ritmo real se mide al grabar.
+- **Duración:** 10:45 (objetivo: 8-12 min). Son unas 1.580 palabras, a unas 147 por minuto.
 - **Convenciones:**
   - `[IMG n]`: imagen n de la ficha ("Imágenes que explican").
   - Lo que va entre corchetes no se lee en voz alta.
@@ -128,7 +128,7 @@ Las fuentes de todo lo que han oído están en la descripción.
 | Explicación del autor: guerras, tierras, Imperio, población | Barquín Gil 1999 |
 | Escasez y precios altos en Cataluña a finales de 1817 | Trigo et al. 2009 |
 
-## Al grabar
+## Al montar
 - Las citas de Maldà y del sacerdote de Braga se atribuyen en pantalla a Trigo et al. 2009.
 
 ## Qué dejé fuera a propósito
@@ -138,7 +138,5 @@ Las fuentes de todo lo que han oído están en la descripción.
 - Nieve en el Montseny y Montserrat en noviembre: la ficha no dice si fue algo anormal para esa época.
 - Datos de Luterbacher y Pfister, Brönnimann y Krämer, y del blog de AEMET: no se leyeron.
 
-## Notas para tu corrección
+## Para el siguiente guion
 - La estructura es: gancho → versión simple → cómo sabemos → pregunta 1 → pregunta 2 → gente → cierre. Si en el video 002 se repite, incumple la condición "la estructura cambia entre videos". Anótala para no copiarla.
-- Lee el guion en voz alta y cronometra. Si pasa de 12 min, lo más fácil de recortar es la sección 3 (cuadros).
-- Al terminar, anota en `metricas/registro-001.md` los minutos de corrección con hora de inicio y de fin.

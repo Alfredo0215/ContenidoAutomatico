@@ -1,6 +1,6 @@
-# Formato candidato: imágenes fijas con narración propia
+# Formato: imágenes que explican
 
-Fecha: 2026-11-01. Estado: **candidato, no decidido** (depende del nicho).
+Fecha: 2026-11-01. Estado: **sustituido en parte.** Se adoptó el 2026-11-03 con imágenes fijas y voz propia; hoy se usan planos animados por código y voz sintética (ver `docs/decisiones.md`). **Siguen vigentes** las condiciones de viabilidad y la tabla de derechos por origen de la imagen.
 
 ## Riesgo de cumplimiento
 El dossier nombra las "presentaciones de imágenes" como ejemplo de contenido genérico o repetitivo [F6, F7]. Pero la política mira el resultado, no la herramienta [F1, F6]: lo que se penaliza es la plantilla con poca variación.
@@ -26,7 +26,7 @@ Video generativo ≈ US$1.50-12 por 30 s [F21, F22] [volátil].
 
 Conclusión: con imágenes fijas el ahorro máximo por video largo es de US$30-240, menos el costo de las imágenes. El video generativo en Shorts no se paga solo con las tasas del dossier.
 
-Costo que no desaparece: el render. Remotion "Automators": mínimo US$100/mes [F25] [volátil]; sigue abierto si la licencia gratuita cubre el uso automatizado.
+Render: hoy se hace con un exportador propio, sin costo. Remotion no se usa; su licencia está en `02-panorama.md` [F39].
 
 ## Lo que el dossier no cubre
 - Precios de generación de imágenes con IA.

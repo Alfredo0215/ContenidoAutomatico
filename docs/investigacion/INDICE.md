@@ -4,7 +4,7 @@ Consulta esta tabla para saber qué dossier abrir. Empieza siempre por su `00-in
 
 | Dossier | Pregunta que responde | Cubre | No cubre | Fecha de corte |
 |---|---|---|---|---|
-| `Youtube-contenido-ia/` | ¿Cómo produzco con IA sin incumplir, y a qué costo? | Políticas de originalidad, declaración de IA, monetización y umbrales, herramientas y costos, API, Shorts, validación de temas | Arranque de un canal y recomendación del video largo | 2026-11-01 (F37 y F38: 2026-12-22) |
+| `Youtube-contenido-ia/` | ¿Cómo produzco con IA sin incumplir, y a qué costo? | Políticas de originalidad, declaración de IA, monetización y umbrales, herramientas y costos, API, Shorts, validación de temas | Arranque de un canal y recomendación del video largo | 2026-11-01 (F37 y F38: 2026-12-22; F39: 2026-12-21) |
 | `calentamiento-canal-youtube/` | ¿Cómo arranca y crece un canal de videos largos? | Recomendación, CTR, retención, primeros 30 segundos, ritmo de publicación, funciones del canal, "calentamiento" | Monetización, políticas, declaración de IA, herramientas | 2026-12-22 (F22: 2026-11-01) |
 
 ## Reglas

@@ -34,7 +34,6 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 
 ## Huecos y desacuerdos abiertos
 - Estado real de la restricción a privado para proyectos API no auditados: documentación oficial (2026-10-15) dice que no aplica; blogs afirman que sí.
-- Cómo interactúa la licencia gratuita de Remotion con renderizado automatizado (el FAQ habla de comprar "Renders" para automatizaciones).
 - Si el algoritmo penaliza canales sin rostro: solo hay reportes de creadores; YouTube dice que la etiqueta de IA no penaliza.
 - Pesos del algoritmo de Shorts y umbrales de retención: sin dato oficial.
 - Detalle del "Shorts Creator Pool" y su umbral de 10M vistas en 90 días: una sola fuente, redacción ambigua.
@@ -51,3 +50,4 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 ## Historial
 - 2026-11-01: versión inicial.
 - 2026-12-22: entran F37 y F38 (requisitos del programa de ingresos y etiquetas de IA) desde `calentamiento-canal-youtube`; sale hacia él la recomendación del video largo. Lo añadido tiene fecha 2026-12-22; el resto conserva la fecha de corte.
+- 2026-12-22: resuelta la duda sobre la licencia de Remotion; entra F39.

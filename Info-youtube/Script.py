@@ -77,4 +77,4 @@ with open("temas_medidos.csv", "w", newline="", encoding="utf-8-sig") as f:
     w.writeheader()
     w.writerows(filas)
 
-print(f"{len(filas)} filas guardadas en datos_youtube.csv")
+print(f"{len(filas)} filas guardadas en temas_medidos.csv")
