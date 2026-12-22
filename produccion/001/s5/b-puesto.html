@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena B: no fue un récord</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script src="../../animacion/planos/puesto.js"></script>
+<script>
+// Idea: 1816 no fue el verano más lluvioso. Schurer et al. 2019: 19 más húmedos entre 1766 y 2000 (235 veranos)
+puestoEnGrupo({
+  total: 235, puesto: 20, nombre: "1816", color: "var(--lluvia)",
+  anteriores: "19 más lluviosos",
+  orden: "235 veranos, del más al menos lluvioso",
+  duracion: 10.72,
+  tiempos: { aparecer: [0.2, 5], anteriores: [5.2, 8.2], destacar: [8.3, 9.6] },
+  audio: { archivo: "../voz/s5.wav", desde: 7.66 },
+});
+</script></body></html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena I: la sequía ya había empezado</title>
+<link rel="stylesheet" href="../../../animacion/estilo.css"></head>
+<body>
+<script src="../../../animacion/motor.js"></script>
+<script src="../../../animacion/piezas.js"></script>
+<script src="../../../animacion/planos/linea-tiempo.js"></script>
+<script>
+// Idea: la sequía es anterior al volcán. Trigo et al. 2009: sequía de 1812-1820. Erupción: abril de 1815
+lineaTiempo({
+  desde: 1810, hasta: 1822,
+  periodo: { inicio: 1812, fin: 1820, nombre: "Sequía", color: "var(--sol)" },
+  hecho: { fecha: 1815.3, nombre: "Tambora, 1815", icono: "volcan", color: "var(--tinta)" },
+  duracion: 7.94,
+  tiempos: { linea: [0, 1], periodo: [0.8, 5], hecho: [5.1, 6.6] },
+  audio: { archivo: "../../../001/voz/s5.wav", desde: 81.38 },
+});
+</script></body></html>

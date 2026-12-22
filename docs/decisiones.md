@@ -150,7 +150,7 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
 
 ### 2026-12-22 — Video 001: se adopta la animación por código
 - El video 001 se hace con planos animados por código (`produccion/animacion/`). La prueba cumplió sus tres criterios según el usuario: mejor que el video de NotebookLM, sin errores de datos y lo publicaría. Se usaron las 3 rondas.
-- Alcance: solo el video 001. Para los siguientes no está decidido.
+- Alcance: solo el video 001. Para los siguientes no está decidido. **(Ampliado el mismo día: ver "Animación para todos los videos".)**
 - CapCut queda para la música y el ensamblado final. Descartado: montar en CapCut con imágenes fijas.
 - Límite de la prueba: el usuario comparó sabiendo cuál era cuál, y el nuestro se hizo para ese guion.
 - Cortina de sección en tinta oscura (`--cortina` en `estilo.css`) para todas las secciones. Descartado: azul, porque se confundía con el color del frío y dejaba un salto entre secciones.
@@ -159,3 +159,24 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
 - El canal se crea antes de subir el primer video. Descartado: esperar a tener el video listo. Motivo: YouTube no exige videos previos y permite resolver antes la verificación. No se hace por "calentar" la cuenta: no se halló respaldo oficial para eso.
 - Los dossiers no se fusionan: cada dato vive en uno solo, según su tema, y `docs/investigacion/INDICE.md` indica cuál. Descartado: un dossier único, porque los [Fn] de cada uno apuntan a fuentes distintas y se romperían citas.
 - No se crea por ahora una skill para ordenar dossiers. En su lugar, `investigacion-profunda` pide el índice antes de investigar. Motivo: solo hay un caso hecho a mano.
+
+### 2026-12-22 — Animación para todos los videos
+- La animación por código se usa en toda la fase 1 y en cualquier video posterior (decisión del usuario). Amplía el alcance decidido ese mismo día para el video 001.
+- Límite que sigue vigente: se reutilizan las piezas, no la estructura ni la secuencia de planos (regla de cumplimiento 1).
+- Es una excepción a "no se automatiza un paso que no se haya hecho a mano varias veces": solo hay una sección hecha con este método. Las piezas comunes aún no se han probado con otro tema.
+
+### 2026-12-22 — Orden del proyecto
+- `produccion/` separa lo común de lo de cada video: `voz.py` y `animacion/` son comunes; `NNN/voz/` y `NNN/sN/` son de cada video; lo descartado va a `_archivo/`. Descartado: una carpeta por video para todo el proyecto, porque `tema/`, `guion/` y `metricas/` solo tienen un archivo por video.
+- `produccion/voz.py` sustituye a `prueba_gemini.py` y a `narrar.py` (Kokoro, retirado). Ya no crea versiones: hay un solo audio por video y una sección con su `.wav` no se vuelve a generar.
+- `CLAUDE.md` deja de cargar el dossier en cada sesión y de repetir reglas que ya están en el `CLAUDE.md` del usuario. Coste aceptado: las tesis del dossier no están siempre a la vista; las reglas de cumplimiento sí.
+- Las entradas anteriores conservan las rutas de su fecha. Equivalencias:
+
+  | Antes | Ahora |
+  |---|---|
+  | `produccion/prueba-gemini-001/v2` | `produccion/001/voz/` |
+  | `produccion/prueba-gemini-001/v1` | `produccion/_archivo/001/voz-gemini-prueba/` |
+  | `produccion/voz-001/` | `produccion/_archivo/001/voz-kokoro/` |
+  | `produccion/guion-visual-001-s5.md` | `produccion/001/s5/guion-visual.md` |
+  | `produccion/imagenes-001/v3/` (y 5 planos de `v2/`) | `produccion/001/s5/` |
+  | `produccion/imagenes-001/v1`, `v2` | `produccion/_archivo/001/planos-v1/`, `planos-v2/` |
+  | `produccion/notebooklm-001/` | `produccion/_archivo/001/notebooklm/` |

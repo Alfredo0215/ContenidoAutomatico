@@ -1,9 +1,0 @@
-{
-  "voz": "../../prueba-gemini-001/v2/s5.wav",
-  "salida": "seccion-5.mp4",
-  "planos": [
-    "a-europa.mp4", "b-puesto.mp4", "c1-animado.mp4", "c2-animado.mp4",
-    "d-presion.mp4", "e-causa.mp4", "f-peninsula.mp4", "g0-lisboa.mp4", "g-animado.mp4",
-    "h-animado.mp4", "i-sequia.mp4", "j1-peninsula.mp4", "j2-respuesta.mp4"
-  ]
-}

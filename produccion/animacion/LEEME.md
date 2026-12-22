@@ -1,6 +1,6 @@
 # Animación por código: proceso para cualquier video
 
-Todo lo de esta carpeta es común a todos los videos. Lo propio de cada uno (datos, textos, tiempos) vive en su carpeta `imagenes-NNN/`.
+Todo lo de esta carpeta es común a todos los videos. Lo propio de cada uno (datos, textos, tiempos) vive en `produccion/NNN/`, con una carpeta por sección (`s1/`, `s2/`...).
 
 ## Qué hay
 | Archivo | Qué hace | ¿Cambia entre videos? |
@@ -29,12 +29,21 @@ Todo lo de esta carpeta es común a todos los videos. Lo propio de cada uno (dat
 Cada archivo explica sus datos en las primeras líneas.
 
 ## Pasos para cada video
-1. **Guion visual** (`guion-visual-NNN.md`): qué idea muestra cada plano y en qué segundo de la voz.
+1. **Guion visual** (`NNN/sN/guion-visual.md`): qué idea muestra cada plano y en qué segundo de la voz.
 2. **Elegir el tipo de plano** según la idea. Si no hay uno que sirva, se crea; no se fuerza la idea para que quepa.
-3. **Crear un `.html` por plano** con solo sus datos. Ejemplo: `imagenes-001/v2/c2-animado.html`.
+3. **Crear un `.html` por plano** con solo sus datos. Ejemplo: `001/s5/c2-animado.html`.
 4. **Revisar en el navegador** con la voz. Con `?t=1.5` al final de la dirección se ve ese instante fijo.
-5. **Exportar a `.mp4`**, desde `produccion/`: `node animacion/exportar.mjs imagenes-NNN/plano.html`. El video sale junto al `.html`, con su voz, a 1920×1080 y 30 fotogramas por segundo.
-6. **Unir los planos**: `node animacion/unir.mjs imagenes-NNN/montaje.json`. Ejemplo: `imagenes-001/v2/montaje-s5.json`. Los planos deben ser seguidos: cada uno empieza donde acaba el anterior.
+5. **Exportar a `.mp4`**, desde `produccion/`: `node animacion/exportar.mjs NNN/sN/plano.html`. El video sale junto al `.html`, con su voz, a 1920×1080 y 30 fotogramas por segundo.
+6. **Unir los planos**: `node animacion/unir.mjs NNN/sN/montaje.json`. Ejemplo: `001/s5/montaje.json`. Los planos deben ser seguidos: cada uno empieza donde acaba el anterior.
+
+Si una ronda nueva sustituye a otra, la vieja va a `_archivo/NNN/`: en `sN/` queda solo lo vigente.
+
+## Qué revisa el usuario en cada sección
+- ¿Cada escena responde a su pregunta? La que no, se quita.
+- ¿La escena principal se entiende sin sonido?
+- ¿Los ejemplos aclaran o confunden?
+- ¿Coinciden los tiempos con lo que se oye?
+- ¿Sobra texto? El texto no debe repetir la frase que se oye.
 
 ## Reglas de diseño
 Corrección del usuario (2026-12-21): un plano de video no es una infografía, se lee al instante.
@@ -47,7 +56,6 @@ Corrección del usuario (2026-12-21): un plano de video no es una infografía, s
 - Donde los iconos se cuentan, el fondo no lleva iconos.
 - El movimiento explica algo; si no, sobra.
 - Simplificar no cambia el dato: los rangos siguen siendo rangos y lo inventado se rotula.
-
 - Nada quieto más de 1,5 s: las animaciones se estiran para acompañar la frase, y el motor añade un zoom muy lento.
 - Los símbolos que parezcan un dato (como los óvalos de presión) se aclaran en la descripción del video.
 
