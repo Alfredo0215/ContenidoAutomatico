@@ -1,19 +1,23 @@
 """Narra un guion con Gemini TTS: un .wav por sección y la narración completa.
 
-Uso: python produccion/voz.py 001 [num_secciones]
-Lee guion/guion-001.md y guarda en produccion/001/voz/. Necesita la variable GEMINI_API_KEY.
+Uso: python produccion/voz.py 001                  genera las secciones que falten
+     python produccion/voz.py 001 --solo 1         solo las primeras N secciones (para probar)
+     python produccion/voz.py 001 --rehacer 3 5    vuelve a generar esas secciones
 
-Una sección que ya tiene su .wav no se vuelve a generar: si algo falla a medias, se ejecuta otra vez.
-Para rehacer una sección, mueve o renombra antes su .wav.
+Lee guion/guion-001.md y necesita la variable GEMINI_API_KEY.
+Salida: produccion/001/voz/ con s1.wav, s2.wav..., narracion-001.wav y ajustes.txt.
+Al rehacer una sección, la versión anterior pasa a produccion/_archivo/001/voz/s3-v1.wav, s3-v2.wav...
 
 Una llamada por sección (no por párrafo) para caber en el nivel gratuito:
 3 llamadas por minuto y 10 por día (visto en AI Studio el 2026-12-16).
 """
+import argparse
 import base64
 import io
 import re
 import sys
 import time
+from datetime import date
 from pathlib import Path
 
 import numpy as np
@@ -62,47 +66,64 @@ def sintetizar(cliente, texto):
     return sf.read(io.BytesIO(wav), dtype="float32")  # WAV en memoria -> números
 
 
+def archivar(archivo, carpeta):
+    """Mueve archivo a carpeta con el primer número de versión libre: s3.wav -> s3-v1.wav, s3-v2.wav..."""
+    carpeta.mkdir(parents=True, exist_ok=True)
+    n = 1
+    while (destino := carpeta / f"{archivo.stem}-v{n}{archivo.suffix}").exists():
+        n += 1
+    archivo.rename(destino)
+    print("Versión anterior:", destino)
+
+
 def main():
-    if len(sys.argv) not in (2, 3):
-        sys.exit("Uso: python produccion/voz.py 001 [num_secciones]")
-    numero = sys.argv[1]
-    limite = int(sys.argv[2]) if len(sys.argv) == 3 else None
+    opciones = argparse.ArgumentParser(description="Narra un guion con Gemini TTS.")
+    opciones.add_argument("numero", help="número del video, p. ej. 001")
+    opciones.add_argument("--solo", type=int, metavar="N", help="solo las primeras N secciones")
+    opciones.add_argument("--rehacer", type=int, nargs="+", default=[], metavar="S", help="secciones que se generan otra vez")
+    args = opciones.parse_args()
+    numero = args.numero
 
     # Leer primero: si el guion no existe, falla antes de crear carpetas.
     todas = leer_secciones(RAIZ / "guion" / f"guion-{numero}.md")
-    secciones = todas[:limite]
+    secciones = todas[:args.solo]
+    ajenas = set(args.rehacer) - {s for s, _ in secciones}
+    if ajenas:
+        sys.exit(f"No hay sección {sorted(ajenas)} entre las que se van a procesar")
     cliente = genai.Client(http_options={"api_version": "v1beta"})  # lee GEMINI_API_KEY
     salida = RAIZ / "produccion" / numero / "voz"
     salida.mkdir(parents=True, exist_ok=True)
 
-    trozos, llamadas = [], 0
+    trozos, nuevas = [], []
     for i, (seccion, texto) in enumerate(secciones):
         archivo = salida / f"s{seccion}.wav"
-        if archivo.exists():
+        if archivo.exists() and seccion not in args.rehacer:
             audio, frecuencia = sf.read(archivo, dtype="float32")
             print(f"s{seccion}.wav ya existe: se reutiliza")
         else:
-            if llamadas > 0:
+            if nuevas:
                 time.sleep(ESPERA)
             audio, frecuencia = sintetizar(cliente, texto)
+            if archivo.exists():  # se archiva cuando la nueva ya llegó: si la API falla, no se pierde nada
+                archivar(archivo, RAIZ / "produccion" / "_archivo" / numero / "voz")
             sf.write(archivo, audio, frecuencia)
-            llamadas += 1
+            nuevas.append(seccion)
             print(f"s{seccion}.wav ({len(audio) / frecuencia:.0f} s) <-", texto[:60])
         if i > 0:
             trozos.append(np.zeros(int(frecuencia * PAUSA_SECCION), dtype=np.float32))
         trozos.append(audio)
 
+    if nuevas:  # un bloque por ejecución: así consta con qué ajustes se hizo cada versión
+        with open(salida / "ajustes.txt", "a", encoding="utf-8") as f:
+            f.write(f"\nfecha: {date.today().isoformat()}\nguion: {numero}\nsecciones generadas: {nuevas}\n"
+                    f"modelo: {MODELO}\nvoz: {VOZ}\nestilo: {ESTILO}\npausa entre secciones: {PAUSA_SECCION}\n")
+    if args.rehacer:
+        print("Aviso: si cambió la duración, revisa los tiempos de los planos de esa sección.")
     if len(secciones) < len(todas):  # una prueba parcial no debe pisar la narración completa
         print(f"Parcial: {len(secciones)} de {len(todas)} secciones. No se crea la narración completa.")
         return
     sf.write(salida / f"narracion-{numero}.wav", np.concatenate(trozos), frecuencia)
-    if llamadas > 0:  # si todo se reutilizó, los ajustes guardados siguen siendo los buenos
-        (salida / "ajustes.txt").write_text(
-            f"guion: {numero}\nsecciones: {len(secciones)}\nmodelo: {MODELO}\nvoz: {VOZ}\n"
-            f"estilo: {ESTILO}\npausa entre secciones: {PAUSA_SECCION}\n"
-            "pausas entre parrafos: las decide el modelo (linea en blanco)\n",
-            encoding="utf-8")
-    print(f"Guardado en {salida} ({llamadas} llamadas)")
+    print(f"Guardado en {salida} ({len(nuevas)} llamadas)")
 
 
 if __name__ == "__main__":

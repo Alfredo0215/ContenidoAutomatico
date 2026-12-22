@@ -167,7 +167,8 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
 
 ### 2026-12-22 — Orden del proyecto
 - `produccion/` separa lo común de lo de cada video: `voz.py` y `animacion/` son comunes; `NNN/voz/` y `NNN/sN/` son de cada video; lo descartado va a `_archivo/`. Descartado: una carpeta por video para todo el proyecto, porque `tema/`, `guion/` y `metricas/` solo tienen un archivo por video.
-- `produccion/voz.py` sustituye a `prueba_gemini.py` y a `narrar.py` (Kokoro, retirado). Ya no crea versiones: hay un solo audio por video y una sección con su `.wav` no se vuelve a generar.
+- `produccion/voz.py` sustituye a `prueba_gemini.py` y a `narrar.py` (Kokoro, retirado). Una sección con su `.wav` no se vuelve a generar salvo que se pida (`--rehacer`).
+- Versiones: lo vigente tiene siempre el mismo nombre y ruta, y la versión anterior pasa sola a `_archivo/` como `-v1`, `-v2`... Descartado: carpetas `v1/`, `v2/` con lo vigente dentro, porque cada versión obligaba a cambiar las rutas de los planos y el montaje acababa mezclando dos carpetas.
 - `CLAUDE.md` deja de cargar el dossier en cada sesión y de repetir reglas que ya están en el `CLAUDE.md` del usuario. Coste aceptado: las tesis del dossier no están siempre a la vista; las reglas de cumplimiento sí.
 - Las entradas anteriores conservan las rutas de su fecha. Equivalencias:
 

@@ -36,7 +36,7 @@ Cada archivo explica sus datos en las primeras líneas.
 5. **Exportar a `.mp4`**, desde `produccion/`: `node animacion/exportar.mjs NNN/sN/plano.html`. El video sale junto al `.html`, con su voz, a 1920×1080 y 30 fotogramas por segundo.
 6. **Unir los planos**: `node animacion/unir.mjs NNN/sN/montaje.json`. Ejemplo: `001/s5/montaje.json`. Los planos deben ser seguidos: cada uno empieza donde acaba el anterior.
 
-Si una ronda nueva sustituye a otra, la vieja va a `_archivo/NNN/`: en `sN/` queda solo lo vigente.
+En `sN/` queda solo lo vigente. `unir.mjs` guarda la versión anterior de la sección en `_archivo/NNN/sN/`; `exportar.mjs` sustituye el `.mp4` del plano.
 
 ## Qué revisa el usuario en cada sección
 - ¿Cada escena responde a su pregunta? La que no, se quita.

@@ -1,6 +1,8 @@
 # Archivo de producción
 
-Pruebas y versiones descartadas. Nada de aquí hace falta para producir un video. Archivado el 2026-12-22.
+Pruebas y versiones descartadas. Nada de aquí hace falta para producir un video. Lo de la tabla se archivó el 2026-12-22.
+
+`voz.py` y `unir.mjs` guardan aquí las versiones anteriores: `NNN/voz/sN-v1.wav` y `NNN/sN/seccion-N-v1.mp4`. `v1` es la más antigua; la vigente está en `produccion/NNN/`, sin número.
 
 | Carpeta | Qué es | ¿Se puede volver a generar? |
 |---|---|---|

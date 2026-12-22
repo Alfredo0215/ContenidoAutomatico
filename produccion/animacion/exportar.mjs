@@ -1,9 +1,10 @@
 // EXPORTAR: convierte un plano .html en .mp4 con su voz. Sirve para cualquier plano hecho con motor.js.
 // Uso:  node exportar.mjs <plano.html> [salida.mp4]
+// Salida: junto al .html, con su mismo nombre. Sustituye a la anterior: un plano se puede volver a exportar desde su .html.
 // Necesita Edge y FFmpeg. No usa librerías de npm.
 import { spawn } from "node:child_process";
 import { once } from "node:events";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, renameSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -17,6 +18,7 @@ const plano = resolve(process.argv[2]);
 const salida = resolve(process.argv[3] ?? plano.replace(/\.html$/, ".mp4"));
 if (!existsSync(plano)) { console.error("No existe: " + plano); process.exit(1); }
 if (!salida.endsWith(".mp4")) { console.error("La salida tiene que terminar en .mp4"); process.exit(1); }
+const parcial = salida.replace(/\.mp4$/, ".parcial.mp4");   // se renombra al acabar: si algo falla, el .mp4 que había sigue intacto
 
 // 1. Abrir Edge sin ventana, con un perfil temporal (no toca el tuyo).
 const perfil = mkdtempSync(join(tmpdir(), "exportar-"));
@@ -64,7 +66,7 @@ try {
   const ffmpeg = spawn("ffmpeg", ["-y", "-loglevel", "error",
     "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "png", "-i", "-", ...voz,
     "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-    "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", salida],
+    "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", parcial],
     { stdio: ["pipe", "inherit", "inherit"] });
   const fin = once(ffmpeg, "close");   // si FFmpeg no está instalado, esto lanza el error
   fin.catch(() => {});
@@ -82,6 +84,7 @@ try {
   ffmpeg.stdin.end();
   const [codigo] = await fin;
   if (codigo !== 0) throw new Error("FFmpeg falló (código " + codigo + ")");
+  renameSync(parcial, salida);
   console.log(`Listo: ${salida} (${total} fotogramas, ${duracion} s)`);
 } catch (error) {
   console.error(error.message);
@@ -93,5 +96,6 @@ try {
   else edge.kill();
   await Promise.race([cerrado, espera(5000)]);
   conexion?.close();
+  try { rmSync(parcial, { force: true }); } catch { console.warn("Quedó un archivo a medias: " + parcial); }
   try { rmSync(perfil, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); } catch { console.warn("Quedó una carpeta temporal: " + perfil); }
 }

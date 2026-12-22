@@ -2,11 +2,13 @@ import csv
 import os
 import re
 from datetime import date
+from pathlib import Path
 
 import requests
 
 API = "https://www.googleapis.com/youtube/v3"
 KEY = os.environ["YOUTUBE_API_KEY"]  # la clave nunca va en el código
+NOMBRE = "historia"  # qué mides: cámbialo junto con BUSQUEDAS, porque da nombre al .csv
 HOY = date.today().isoformat()  # fecha de la consulta, p. ej. "2026-11-02"
 
 BUSQUEDAS = {                                                                                                                                                                                                                                                
@@ -71,10 +73,18 @@ for nicho, consultas in BUSQUEDAS.items():
                 "fecha_consulta": HOY,
             })
 
+# Se guarda junto a este script: historia-2026-12-22.csv. Si ya existe, historia-2026-12-22-v2.csv, -v3...
+carpeta = Path(__file__).resolve().parent
+archivo = carpeta / f"{NOMBRE}-{HOY}.csv"
+version = 2
+while archivo.exists():
+    archivo = carpeta / f"{NOMBRE}-{HOY}-v{version}.csv"
+    version += 1
+
 # utf-8-sig: Excel lee bien las tildes
-with open("temas_medidos.csv", "w", newline="", encoding="utf-8-sig") as f:
+with open(archivo, "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=filas[0].keys())
     w.writeheader()
     w.writerows(filas)
 
-print(f"{len(filas)} filas guardadas en temas_medidos.csv")
+print(f"{len(filas)} filas guardadas en {archivo}")

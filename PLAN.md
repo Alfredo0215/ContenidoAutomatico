@@ -47,9 +47,21 @@ docs/         decisiones.md, analisis/ (nicho, imágenes y herramientas) e inves
 ```
 Las etapas se pasan archivos: así cada una se prueba sola y se puede cambiar una herramienta sin tocar el resto.
 
-- **Voz:** `produccion\.venv\Scripts\python produccion\voz.py 001 [num_secciones]`. Necesita `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; una llamada por sección. No regenera las secciones que ya tienen `.wav`.
+- **Voz:** `produccion\.venv\Scripts\python produccion\voz.py 001`; `--solo N` para probar y `--rehacer 3 5` para repetir secciones. Necesita `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; una llamada por sección. No regenera las secciones que ya tienen `.wav`.
 - **Animación:** necesita Edge, Node.js y FFmpeg.
-- **Medir temas:** desde `tema\medicion`, `.venv\bin\python.exe medir_temas.py` (este entorno usa `bin\`, no `Scripts\`). Necesita `YOUTUBE_API_KEY`. Guarda `temas_medidos.csv`, que se sobrescribe en cada uso: para conservarlo, renómbralo con qué mide y la fecha.
+
+Salidas y versiones (lo vigente nunca lleva número; un `-vN` en `_archivo/` es una versión anterior, y `v1` es la más antigua):
+
+| Genera | Salida vigente | Al generar otra vez |
+|---|---|---|
+| `voz.py` | `produccion/NNN/voz/sN.wav` | La anterior pasa a `_archivo/NNN/voz/sN-v1.wav` |
+| `voz.py` | `narracion-NNN.wav`, en la misma carpeta | Se rehace uniendo las secciones vigentes |
+| `exportar.mjs` | `produccion/NNN/sN/plano.mp4` | Se sustituye: sale de su `.html`, que está en Git |
+| `unir.mjs` | `produccion/NNN/sN/seccion-N.mp4` | La anterior pasa a `_archivo/NNN/sN/seccion-N-v1.mp4`, solo si cambió |
+| CapCut (a mano) | `produccion/NNN/video-NNN.mp4` | Mueve antes la anterior a `_archivo/NNN/video-NNN-v1.mp4` |
+| `medir_temas.py` | `tema/medicion/NOMBRE-fecha.csv` | Se conservan todas: `-v2`, `-v3` si es el mismo día |
+
+- **Medir temas:** `tema\medicion\.venv\bin\python.exe tema\medicion\medir_temas.py` (este entorno usa `bin\`, no `Scripts\`). Necesita `YOUTUBE_API_KEY`. Antes de usarlo, cambia `BUSQUEDAS` y `NOMBRE`.
 - Git no guarda `.mp4`, `.wav` ni `.mp3`: solo los protege la copia de seguridad a mano. Para un video, basta copiar `produccion/NNN/` y el proyecto de CapCut.
 
 ## Pasos de un video
