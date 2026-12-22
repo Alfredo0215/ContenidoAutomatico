@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena J, plano 1: no se sabe más</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script src="../../animacion/datos/costas.js"></script>
+<script src="../../animacion/planos/mapa.js"></script>
+<script>
+// Idea: en la península, la lluvia queda sin explicar
+mapa({
+  duracion: 6.18,
+  camara: [{ t: 0, lon: -3.5, lat: 40.2, ancho: 2000 }, { t: 6.18, lon: -3.5, lat: 40.2, ancho: 1750 }],
+  capas: [
+    { tipo: "icono", lon: -5.2, lat: 40.2, icono: "gota", color: "var(--lluvia)", escala: 5, entrada: [0.2, 0.8] },
+    { tipo: "rotulo", lon: -2, lat: 38.9, texto: "?", tamano: 380, entrada: [1.8, 2.4] },
+  ],
+  audio: { archivo: "../../prueba-gemini-001/v2/s5.wav", desde: 89.32 },
+});
+</script></body></html>

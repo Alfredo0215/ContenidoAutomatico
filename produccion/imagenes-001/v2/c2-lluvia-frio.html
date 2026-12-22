@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Escena C, plano 2: lluvia y frío</title>
+<link rel="stylesheet" href="estilo.css"></head>
+<body><script src="base.js"></script>
+<script>
+// Un dibujo = una vez. Frío: 7 llenos (mínimo) y hasta 100 (máximo), a la misma escala que la lluvia
+let copos = "";
+for (let i = 0; i < 100; i++) {
+  const fila = 9 - Math.floor(i / 10), col = i % 10;   // se llena desde abajo
+  copos += copo(950 + col * 74, 130 + fila * 74, 1, i < 7 ? "" : "tenue");
+}
+plano(
+  gota(330, 796, 1) + mediaGota(404, 796, 1) + gota(478, 796, 1, "tenue") + copos +
+  `<text x="300" y="935" font-size="84">Lluvia</text>
+   <text x="300" y="1010" font-size="58">1,5 a 3 veces</text>
+   <text x="920" y="935" font-size="84">Frío</text>
+   <text x="920" y="1010" font-size="58">7 a 100 veces</text>`
+);
+</script></body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>IMG 4: cuánto influyó el volcán</title>
+<style>
+  :root {
+    --fondo: #191919; --tinta: #efefef; --tinta-2: #9c9c9c;
+    --linea: #303030; --eje: #474747;
+    --frio: #338ced; --lluvia: #00a888;
+  }
+  body { margin: 0; background: var(--fondo); }
+  svg { display: block; font-family: "Segoe UI", system-ui, sans-serif; }
+  /* Borde del color del fondo: tapa la cuadrícula detrás del texto */
+  text { fill: var(--tinta); stroke: var(--fondo); stroke-width: 10; paint-order: stroke; }
+  .suave { fill: var(--tinta-2); }
+</style>
+</head>
+<body>
+<!-- Escala lineal: x = 160 + 16 * veces. Así 0 cae en 160 y 100 en 1760. -->
+<svg width="1920" height="1080" viewBox="0 0 1920 1080">
+  <text x="160" y="150" font-size="60" font-weight="600">¿Cuántas veces más probable lo hizo el volcán?</text>
+  <text x="160" y="210" font-size="34" class="suave">Verano de 1816 en Europa central</text>
+
+  <!-- Cuadrícula: 25, 50, 75 y 100 -->
+  <g stroke="var(--linea)" stroke-width="2">
+    <line x1="560" y1="300" x2="560" y2="880"/>
+    <line x1="960" y1="300" x2="960" y2="880"/>
+    <line x1="1360" y1="300" x2="1360" y2="880"/>
+    <line x1="1760" y1="300" x2="1760" y2="880"/>
+  </g>
+  <line x1="160" y1="880" x2="1760" y2="880" stroke="var(--eje)" stroke-width="3"/>
+
+  <!-- Referencia: 1 vez = igual que sin volcán -->
+  <line x1="176" y1="300" x2="176" y2="900" stroke="var(--tinta)" stroke-width="3" stroke-dasharray="4 8"/>
+
+  <!-- Lluvia: de 1,5 (184) a 3 (208) -->
+  <rect x="184" y="370" width="24" height="64" rx="4" fill="var(--lluvia)"/>
+  <text x="236" y="397" font-size="44" font-weight="600">Lluvia</text>
+  <text x="236" y="444" font-size="38">1,5 a 3 veces</text>
+
+  <!-- Frío: de 7 (272) a 100 (1760) -->
+  <text x="272" y="600" font-size="44" font-weight="600">Frío <tspan font-size="38" font-weight="400" dx="14">7 a 100 veces</tspan></text>
+  <rect x="272" y="630" width="1488" height="64" rx="4" fill="var(--frio)"/>
+  <g fill="var(--tinta)" stroke="var(--fondo)" stroke-width="4">
+    <circle cx="272" cy="662" r="13"/>
+    <circle cx="640" cy="662" r="13"/>
+    <circle cx="1760" cy="662" r="13"/>
+  </g>
+  <g font-size="32">
+    <text x="272" y="745">7</text>
+    <text x="272" y="785" class="suave">lo más prudente</text>
+    <text x="640" y="745" text-anchor="middle">unas 30</text>
+    <text x="640" y="785" text-anchor="middle" class="suave">un modelo</text>
+    <text x="1760" y="745" text-anchor="end">unas 100</text>
+    <text x="1760" y="785" text-anchor="end" class="suave">otro modelo</text>
+  </g>
+
+  <!-- Eje -->
+  <g font-size="32" class="suave">
+    <text x="160" y="940" class="suave">1 = igual que sin volcán</text>
+    <text x="560" y="940" text-anchor="middle" class="suave">25</text>
+    <text x="960" y="940" text-anchor="middle" class="suave">50</text>
+    <text x="1360" y="940" text-anchor="middle" class="suave">75</text>
+    <text x="1760" y="940" text-anchor="middle" class="suave">100 veces</text>
+  </g>
+  <text x="160" y="1020" font-size="28" class="suave">Fuente: Schurer et al. 2019</text>
+</svg>
+</body>
+</html>

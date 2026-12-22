@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Escena C, plano 1: lluvia</title>
+<link rel="stylesheet" href="estilo.css"></head>
+<body><script src="base.js"></script>
+<script>
+// 1,5 a 3 veces: una gota y media llenas, el resto tenue
+plano(
+  gota(610, 430, 4.4) + mediaGota(960, 430, 4.4) + gota(1310, 430, 4.4, "tenue") +
+  `<text x="960" y="800" font-size="120" text-anchor="middle">1,5 a 3 veces</text>
+   <text x="960" y="885" font-size="60" text-anchor="middle">más probable la lluvia</text>`
+);
+</script></body></html>

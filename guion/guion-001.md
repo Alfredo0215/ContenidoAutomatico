@@ -1,6 +1,6 @@
 # Guion 001: 1816, el año sin verano
 
-- **Estado:** borrador v1, escrito por Claude el 2026-12-12 (opción B). Lo corrige el usuario.
+- **Estado:** cerrado el 2026-12-17 sin cambios respecto al borrador v1 (escrito por Claude el 2026-12-12, opción B). El usuario lo leyó y lo acepta tal cual para el piloto, con los puntos conocidos de la comparación con la ficha (ver `docs/decisiones.md`, 2026-12-17).
 - **Ángulo (aprobado):** "¿Fue culpa del volcán? Del frío, casi seguro; de la lluvia, solo en parte."
 - **Única fuente de datos:** `tema/tema-001.md`. Cada cifra está en la tabla "Datos y fuente" del final.
 - **Duración objetivo:** de 8 a 12 min. El ritmo real se mide al grabar.

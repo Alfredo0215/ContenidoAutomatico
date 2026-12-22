@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena G: el truco del porcentaje</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script src="../../animacion/planos/vaso.js"></script>
+<script>
+// Idea: un porcentaje enorme puede ser poca agua. Cifras INVENTADAS: el aviso es obligatorio
+vaso({
+  capacidad: 60, normal: 4, nuevo: 12, aviso: "Por ejemplo", color: "var(--lluvia)",
+  duracion: 6.08,
+  tiempos: { aviso: [0, 0.5], aparecer: [0, 1.6], subir: [2.1, 3.7], porcentaje: [3.3, 5] },
+  audio: { archivo: "../../prueba-gemini-001/v2/s5.wav", desde: 60.42 },
+});
+</script></body></html>

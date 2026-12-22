@@ -1,0 +1,9 @@
+/* Estilo común de todos los planos: se cambia aquí y afecta a todos. */
+:root {
+  --papel: #efe6d3; --tinta: #2b2621;
+  --frio: #2f6690; --lluvia: #2a8f86; --sol: #e0a04a;
+}
+body { margin: 0; background: var(--papel); }
+svg { display: block; font-family: Georgia, serif; }
+text { fill: var(--tinta); }
+.tenue { opacity: .38; }

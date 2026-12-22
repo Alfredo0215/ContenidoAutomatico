@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Escena G: Lisboa</title>
+<link rel="stylesheet" href="estilo.css"></head>
+<body><script src="base.js"></script>
+<script>
+// Vaso de 60 litros y 660 px de alto: 11 px por litro. Normal: 4 litros (44 px). Con más lluvia: 12 (132 px)
+plano(
+  `<rect x="360" y="728" width="400" height="132" fill="var(--lluvia)"/>
+   <path d="M366 816 H754" stroke="var(--papel)" stroke-width="6" stroke-dasharray="16 14"/>
+   <path d="M354 200 V866 H766 V200" fill="none" stroke="var(--tinta)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="930" y="440" font-size="84" font-style="italic">Por ejemplo</text>
+   <text x="920" y="660" font-size="230">+200 %</text>`
+);
+</script></body></html>

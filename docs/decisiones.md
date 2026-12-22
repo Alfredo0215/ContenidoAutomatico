@@ -122,3 +122,35 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
 - Datos verificados el 2026-12-16/17 [volátil]: nivel gratuito de 3 llamadas/min y 10/día (AI Studio); en ese nivel Google usa los textos para mejorar sus productos. Pago: $9 por 1M tokens de audio hasta 2026-12-31 y $18 desde 2027-01-01 (25 tokens/s), unos $0,27 por video de 10-11 min. Máximo ~11 min de audio por llamada.
 - Forma de uso: una llamada por sección del guion (7 en guion-001), para caber en el nivel gratuito.
 - Costes aceptados: dependencia de un servicio externo; el audio no es reproducible igual en otra ejecución, así que el audio de cada video se genera y se cierra de una vez (decisión del usuario); no hay diccionario de pronunciación, así que los errores se corrigen en el texto del guion.
+
+### 2026-12-17 — Video 001: guion cerrado sin corregir
+- El guion v1 se acepta tal cual para el piloto (15 min de lectura del usuario). Vale solo para el video 001.
+- Razón del usuario: el piloto mide si el video producido atrae vistas, no si el contenido es perfecto ahora.
+- Puntos conocidos que quedan sin corregir (comparación de Claude con `tema/tema-001.md`, 2026-12-17):
+  - Dicen más que la fuente: "la mayor parte" de la lluvia por la presión (Schurer: "much of"), en la sección 5 y el cierre; "termómetros y modelos coinciden [...] hasta Lisboa" (los modelos son solo de Europa central); "cerca de 3 grados" en la península (Trigo: 2-3 °C; Cádiz solo agosto); "nadie lo ha analizado" (lo solar: el estudio solo dice que no lo analiza); "un precio que apenas se movió" (cayó un 26 % hasta 1818).
+  - Sin respaldo en la ficha: abril de 1815 y Sumbawa; detalles del mecanismo (capa de nubes, meses en extenderse); "se suele decir" lo de Turner; la cifra de la cuarta parte "circula"; el "precio más alto del periodo" en abril de 1816 (anexo mensual sin comprobar).
+- Coste aceptado: el video publicado contiene esas frases. Corregirlas ahora obligaría a regenerar el audio, que ya está revisado y cerrado.
+- Pendiente: en el paso 9, decidir si esta lectura cumple la condición 3 del 2026-12-13 (leer el guion contra la ficha).
+
+### 2026-12-21 — Prueba aislada: imágenes y montaje por código con Claude
+- Qué es: probar si Claude puede dibujar las imágenes con código y montarlas con la voz, usando solo la sección 5 de guion-001 (99 s). **No cambia de fase ni sustituye a CapCut:** el video 001 sigue su plan.
+- Supuestos confirmados por el usuario: estilo explicativo y sobrio, con mapas y datos animados (sin personajes ni escenas realistas); automatización parcial, con su revisión de las imágenes y del montaje.
+- Pasos: 1) guion visual (`produccion/guion-visual-001-s5.md`); 2) dos imágenes fijas, IMG 4 y 6b; 3) animación y montaje, solo si el usuario aprueba el paso 2; 4) comparación con un video de NotebookLM sobre el mismo tema.
+- Los pasos 1 y 2 sirven también para los pasos 4 y 5 del video 001. El 3 adelanta trabajo de la fase 2, contra la regla de no automatizar lo que no se ha hecho a mano varias veces; se acepta solo como prueba aislada.
+- Criterio para seguir: se entiende mejor que el de NotebookLM, no tiene errores de datos y el usuario lo publicaría. Máximo tres rondas de corrección; si no llega, se descarta el montaje por código y Claude hace solo imágenes para CapCut.
+- Regla de diseño del usuario (2026-12-21): un plano se lee al instante; una idea por plano, no una infografía. Detalle en `produccion/animacion/LEEME.md`.
+- Objetivo aclarado por el usuario (2026-12-21): el resultado buscado es un proceso replicable para cualquier video; el 001 es el primer caso de prueba. Lo común (motor, piezas, estilo, reglas) va separado de los datos de cada video. Se reutilizan piezas, no la estructura del video (regla de cumplimiento 1).
+- Herramienta del paso 3: exportador propio (`produccion/animacion/exportar.mjs`) con Edge, Node.js 26.15.1 y FFmpeg 9.0.2, instalados el 2026-12-21 con winget. HyperFrames, previsto al principio, no hizo falta: el motor ya dibuja cualquier instante y así no hay dependencias de npm. Se reconsidera si hacen falta transiciones o efectos que cueste mantener a mano.
+- Mapas: costas de Natural Earth, sin fronteras (las actuales serían un anacronismo). Licencia verificada el 2026-12-21: dominio público, uso comercial permitido y sin obligación de citar (https://www.naturalearthdata.com/about/terms-of-use/).
+- Correcciones del usuario en la ronda 2: sin tramos quietos, con transiciones entre planos y al empezar y acabar cada sección. Se eligió fundido entre planos y cortina circular por sección. Descartado: cortes secos.
+- Ronda 3, planos llenos (usuario, 2026-12-21): el dibujo principal llega a los bordes. Sale de comparar con NotebookLM, que llena la pantalla pero con objetos que no explican. Se toma la idea, no su estilo. Descartado: llenar añadiendo elementos. Sustituye a la regla "espacio vacío a propósito".
+- "Esquema" se quita del plano de presión porque confundía; se aclara en la descripción del video. Descartado: mantenerlo en pantalla.
+- Música: la elige y añade el usuario en CapCut, al final. Falta verificar su licencia.
+- Dato verificado el 2026-12-21 [volátil]: el FAQ oficial de Remotion permite a una persona automatizar renders gratis, también con uso comercial (https://www.remotion.dev/docs/license-pricing-compliance/faq).
+
+### 2026-12-22 — Video 001: se adopta la animación por código
+- El video 001 se hace con planos animados por código (`produccion/animacion/`). La prueba cumplió sus tres criterios según el usuario: mejor que el video de NotebookLM, sin errores de datos y lo publicaría. Se usaron las 3 rondas.
+- Alcance: solo el video 001. Para los siguientes no está decidido.
+- CapCut queda para la música y el ensamblado final. Descartado: montar en CapCut con imágenes fijas.
+- Límite de la prueba: el usuario comparó sabiendo cuál era cuál, y el nuestro se hizo para ese guion.
+- Cortina de sección en tinta oscura (`--cortina` en `estilo.css`) para todas las secciones. Descartado: azul, porque se confundía con el color del frío y dejaba un salto entre secciones.

@@ -1,0 +1,14 @@
+/* Estilo del canal. Un video puede cambiar un color redefiniendo la variable en su propio .html */
+:root {
+  --papel: #efe6d3; --tinta: #2b2621;
+  --frio: #2f6690; --lluvia: #2a8f86; --sol: #e0a04a;
+  --cortina: var(--tinta);
+  --tierra: #d6c6a3; --costa: #a18d66;
+}
+body { margin: 0; background: var(--papel); overflow: hidden; }
+svg { position: absolute; inset: 0; width: 100vw; height: 100vh; font-family: Georgia, serif; }
+text { fill: var(--tinta); text-rendering: geometricPrecision; }   /* sin esto, las letras tiemblan con el zoom */
+/* Texto sobre un mapa: borde claro para que se lea encima de cualquier cosa */
+.halo text { stroke: var(--papel); stroke-width: 14; stroke-linejoin: round; paint-order: stroke; }
+#controles { position: absolute; left: 2vw; right: 2vw; bottom: 1.5vh; display: flex; gap: 1vw; align-items: center; font: 16px Georgia, serif; color: var(--tinta); }
+#controles input { flex: 1; }

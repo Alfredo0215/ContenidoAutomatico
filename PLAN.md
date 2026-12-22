@@ -1,12 +1,12 @@
 # PLAN: estado del proyecto
 
-Última actualización: 2026-12-17. Las decisiones vigentes están resumidas en `CLAUDE.md` ("Decisiones vigentes") y el historial completo en `docs/decisiones.md`; este archivo guarda el estado y lo que sigue.
+Última actualización: 2026-12-22. Las decisiones vigentes están resumidas en `CLAUDE.md` ("Decisiones vigentes") y el historial completo en `docs/decisiones.md`; este archivo guarda el estado y lo que sigue.
 
 ## Estado actual
 - **Fase 0 cerrada (2026-11-03).**
-- **Fase 1: plan aceptado (2026-11-05), video 001 en curso (paso 3).** Producir y publicar 3-5 videos casi a mano, anotando tiempo y costo de cada paso.
-- **Siguiente acción: el usuario corrige el borrador v1 de `guion/guion-001.md` y cierra el paso 3** (ver "Siguiente paso").
-- Código del proyecto: `Info-youtube/Script.py` (toma de datos del paso 4), `produccion/prueba_gemini.py` (paso 6, voz con Gemini; el que se usa) y `produccion/narrar.py` (Kokoro; queda hasta la migración). Uso: `produccion\.venv\Scripts\python produccion\prueba_gemini.py 001 [num_secciones] [vN para continuar]`; necesita la variable `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; un guion = 1 llamada por sección.
+- **Fase 1: plan aceptado (2026-11-05), video 001 en curso (paso 3 cerrado el 2026-12-17).** Producir y publicar 3-5 videos casi a mano, anotando tiempo y costo de cada paso.
+- **Siguiente acción (Claude, cuando el usuario lo pida): escribir el guion visual de la sección 1 (Gancho) en `produccion/guion-visual-001-s1.md`.** El usuario lo revisa antes de dibujar. Quedan 6 secciones: 1, 2, 3, 4, 6 y 7. Pasos 3 y 6 cerrados.
+- Código del proyecto: `Info-youtube/Script.py` (toma de datos del paso 4), `produccion/prueba_gemini.py` (paso 6, voz con Gemini; el que se usa) y `produccion/narrar.py` (Kokoro; queda hasta la migración). Uso: `produccion\.venv\Scripts\python produccion\prueba_gemini.py 001 [num_secciones] [vN para continuar]`; necesita la variable `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; un guion = 1 llamada por sección. Animación y montaje (adoptado para el video 001): `produccion/animacion/`, uso en su `LEEME.md`; necesita Edge, Node.js y FFmpeg.
 
 ## Fases
 | Fase | Qué es | Criterio de aceptación |
@@ -25,6 +25,7 @@ Carpetas confirmadas por el usuario (2026-11-05). Un solo proyecto con etapas in
 tema/       → tema-NNN.md (ángulo, fuentes, por qué este tema)
 guion/      → guion-NNN.md
 produccion/ → video-NNN.mp4 · prueba_gemini.py, narrar.py + .venv/ (Python 3.12) · prueba-gemini-NNN/vN/ (un .wav por sección y narracion-NNN.wav)
+              animacion/ (común a todos los videos) · guion-visual-NNN.md · imagenes-NNN/ (planos .html y .mp4) · notebooklm-NNN/
 publicar/   → revisión humana + subida
 metricas/   → registro-NNN.md (tiempo y costo por paso, y resultados a 7 y 28 días)
 ```
@@ -32,15 +33,18 @@ metricas/   → registro-NNN.md (tiempo y costo por paso, y resultados a 7 y 28 
 Por qué: las etapas comparten datos (no son dos programas), y separarlas por archivos permite probar cada una sola y cambiar la herramienta de producción sin tocar el resto.
 
 ## Siguiente paso
-**Video 001 (1816, el año sin verano): paso 3, guion.** Empezado el 2026-12-12; registro en `metricas/registro-001.md`.
+**Video 001 (1816, el año sin verano): paso 4.** Empezado el 2026-12-12; registro en `metricas/registro-001.md`.
 - Paso 1 cerrado (2026-12-12): `tema/tema-001.md`, ángulo "¿Fue culpa del volcán? Del frío, casi seguro; de la lluvia, solo en parte."
 - Paso 2 cerrado (2026-12-12): 4 fuentes leídas (Schurer 2019, Trigo 2009, Zerefos 2007, Barquín Gil 1999) y diferencia con los dos videos más vistos confirmada. Detalle en la ficha.
-1. Paso 3: el borrador v1 de `guion/guion-001.md` ya existe (escrito por Claude el 2026-12-12, opción B). Falta que el usuario lo corrija contra la ficha (tabla "Datos y fuente") y anote sus minutos en `metricas/registro-001.md`, paso 3. Con voz sintética, esta lectura es la que sostiene el paso 9.
+- Paso 3 cerrado (2026-12-17): guion v1 aceptado sin cambios para el piloto, 15 min de lectura. Hay puntos conocidos sin corregir (lista en `docs/decisiones.md`, 2026-12-17); el paso 9 decide si la lectura cuenta como la lectura contra la ficha que exige la condición 3 del 2026-12-13.
+- Paso 6 cerrado (2026-12-17): audio `produccion/prueba-gemini-001/v2` revisado entero y con copia de seguridad. Unas 5 h en total: al menos 30 min de generar y revisar el audio (paso 6) y unos 270 de montar el entorno, que se anotan como coste de una sola vez (ver `metricas/registro-001.md`).
+1. Pasos 4, 5 y 7, sección por sección: guion visual → revisión del usuario → planos → sección montada → revisión. Fuera solo hay que buscar el cuadro de la IMG 7 y verificar sus derechos. La estructura visual cambia entre secciones: no se copia la de la sección 5.
+
+**Prueba de montaje por código: cerrada y adoptada (2026-12-22).** Razones en `docs/decisiones.md`; resultados en `produccion/guion-visual-001-s5.md`. Sección 5 terminada: `produccion/imagenes-001/v3/seccion-5.mp4`. Lo común está en `produccion/animacion/` (empezar por su `LEEME.md`).
 
 Pendientes que se resuelven antes del paso indicado (no bloquean el inicio):
-- Antes del paso 4: elegir dónde buscar imágenes.
-- Antes del paso 5: elegir herramienta de mapas y gráficos.
-- Paso 6 (voz): prueba hecha y motor decidido (Gemini, 2026-12-17). `produccion/prueba-gemini-001/v2` está hecho con el borrador v1 del guion; si el paso 3 cambia el texto, se regenera entero con `prueba_gemini.py 001` (7 llamadas) y se cierra de una vez. Después: copia de seguridad en disco o USB.
+- Antes del paso 7: el usuario elige la música y se verifica su licencia.
+- Al cerrar el video 001: repartir en `metricas/registro-001.md` las 3-4 h de la prueba entre coste de una sola vez y trabajo del video.
 - Migración (fase D del plan de voz): pasar la síntesis de Gemini a `narrar.py` y retirar Kokoro. Claude propone el código; se hace cuando el usuario lo pida, no bloquea el video 001.
 - Antes del paso 7: reverificar costo y condiciones de CapCut [volátil] y localizar dónde guarda sus proyectos.
 
@@ -64,7 +68,7 @@ Se hace un video completo hasta el paso 10 (publicado), se revisa el registro y 
 | 4 | Planear las imágenes y verificar derechos | Lista: imagen, qué explica, origen, licencia | `produccion/` |
 | 5 | Crear mapas, líneas de tiempo y diagramas | Imágenes | `produccion/` |
 | 6 | Generar la voz con Gemini TTS, escucharla entera (nombres y cifras) y cerrarla de una vez | Audio | `produccion/` |
-| 7 | Editar y exportar con CapCut | `video-NNN.mp4` | `produccion/` |
+| 7 | Montar por código; música y ensamblado final en CapCut | `video-NNN.mp4` | `produccion/` |
 | 8 | Título, miniatura y descripción con fuentes | Ficha de subida | `publicar/` |
 | 9 | **Revisión humana** con la lista de abajo | Aprobado o corregir | `publicar/` |
 | 10 | Subir a mano desde YouTube Studio | Video publicado | `publicar/` |
@@ -101,7 +105,7 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 
 ### Puntos abiertos según la fase
 - Fase 1: costo real por video frente al ingreso (la fase lo mide) y camino a los umbrales de monetización (empieza a dar datos, no lo resuelve).
-- Solo fase 2: restricción a "privado" en subidas por API y licencia de Remotion.
+- Solo fase 2: restricción a "privado" en subidas por API.
 
 ## Tareas de mantenimiento pendientes (las hace el usuario)
 - **`requirements.txt`: hecho (2026-11-08).** Para regenerarlo, usa `Info-youtube\.venv\bin\python.exe -m pip freeze`: este `.venv` usa `bin\`, no `Scripts\`.
@@ -112,7 +116,7 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 ## Preguntas abiertas
 - Punto de revisión del nicho: **N = 15 videos publicados** (decidido el 2026-11-01). Sin confirmar por el usuario: si es un único punto de revisión que juzga a la vez costo, proceso y nicho.
 - Métricas de N = 15 y valor que obliga a cambiar de nicho: se definen **al cerrar la fase 1**, con datos reales de tiempo y costo. No resolverlo antes.
-- Formato: **decidido** (2026-11-03): largo de 8-12 min, imágenes fijas y voz sintética (Gemini desde 2026-12-17), sin Shorts en la fase 1 (ver `docs/decisiones.md`).
+- Formato: **decidido** (2026-11-03): largo de 8-12 min, planos animados por código (video 001) y voz sintética (Gemini desde 2026-12-17), sin Shorts en la fase 1 (ver `docs/decisiones.md`).
 - Arquitectura: carpetas **confirmadas** (2026-11-05). Se prueban al usarlas en la fase 1.
 - En la revisión de N = 15 hay que volver a mirar que Historia sigue sin una vista esperada medida. Si entonces se compara con otro nicho, falta aplicar a #2 la misma corrección de canales que a #4.
 - Presupuesto mensual: sin fijar. La prueba de rentabilidad ya se hizo y supuso $0 por video en la fase 1. Falta que el usuario decida si lo fija con el registro de costos real.

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena D: la presión del aire</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script src="../../animacion/datos/costas.js"></script>
+<script src="../../animacion/planos/mapa.js"></script>
+<script>
+// Idea: la baja presión trae la lluvia, con o sin volcán. Los óvalos son un símbolo, no datos medidos: decirlo en la descripción del video
+mapa({
+  duracion: 7.46,
+  camara: [{ t: 0, lon: 7.5, lat: 47.5, ancho: 4000 }, { t: 7.46, lon: 7.5, lat: 47.5, ancho: 3750 }],
+  capas: [
+    { tipo: "presion", lon: 7.5, lat: 51.5, radio: 1150, color: "var(--frio)", entrada: [1.2, 3.8] },
+    { tipo: "lluvia", lon: [-3, 18], lat: [42.5, 46], color: "var(--lluvia)", gotas: 16, entrada: [0.2, 0.8] },
+    { tipo: "rotulo", lon: 7.5, lat: 50.7, texto: "Baja presión", tamano: 110, entrada: [1.8, 3] },
+    { tipo: "rotulo", lon: 7.5, lat: 39.2, texto: "con o sin volcán", tamano: 100, entrada: [5.3, 6.3] },
+  ],
+  audio: { archivo: "../../prueba-gemini-001/v2/s5.wav", desde: 32.48 },
+});
+</script></body></html>

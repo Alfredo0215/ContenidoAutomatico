@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>IMG 6b: lluvia en Lisboa y Barcelona</title>
+<style>
+  :root {
+    --fondo: #191919; --tinta: #efefef; --tinta-2: #9c9c9c;
+    --linea: #303030; --eje: #6a6a6a;
+    --lluvia: #00a888; --seco: #e76624;
+  }
+  body { margin: 0; background: var(--fondo); }
+  svg { display: block; font-family: "Segoe UI", system-ui, sans-serif; }
+  text { fill: var(--tinta); }
+  .suave { fill: var(--tinta-2); }
+</style>
+</head>
+<body>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080">
+  <line x1="1010" y1="110" x2="1010" y2="930" stroke="var(--linea)" stroke-width="3"/>
+
+  <!-- LISBOA. Escala de los vasos: 8 px por litro; el fondo está en y=850 -->
+  <text x="130" y="150" font-size="60" font-weight="600">Lisboa</text>
+  <text x="130" y="210" font-size="36" class="suave">Verano de 1816: mucho en %, poco en cantidad</text>
+
+  <text x="130" y="300" font-size="34" font-weight="600">Ejemplo con números inventados (litros)</text>
+
+  <g font-size="28">
+    <text x="205" y="380" text-anchor="end" class="suave">60</text>
+    <text x="205" y="540" text-anchor="end" class="suave">40</text>
+    <text x="205" y="700" text-anchor="end" class="suave">20</text>
+    <text x="205" y="860" text-anchor="end" class="suave">0</text>
+  </g>
+  <g stroke="var(--linea)" stroke-width="2">
+    <line x1="225" y1="370" x2="730" y2="370"/>
+    <line x1="225" y1="530" x2="730" y2="530"/>
+    <line x1="225" y1="690" x2="730" y2="690"/>
+  </g>
+
+  <!-- 4 litros = 32 px; 12 litros = 96 px -->
+  <rect x="260" y="818" width="180" height="32" fill="var(--lluvia)"/>
+  <rect x="520" y="754" width="180" height="96" fill="var(--lluvia)"/>
+  <g fill="none" stroke="var(--eje)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M257 360 V852 H443 V360"/>
+    <path d="M517 360 V852 H703 V360"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="350" y="800" font-size="36" font-weight="600">4 litros</text>
+    <text x="610" y="736" font-size="36" font-weight="600">12 litros</text>
+    <text x="350" y="900" font-size="30" class="suave">mes normal</text>
+    <text x="610" y="900" font-size="30" class="suave">mes más lluvioso</text>
+  </g>
+  <text x="745" y="640" font-size="64" font-weight="600">+200 %</text>
+  <text x="747" y="684" font-size="30" class="suave">y sigue casi vacío</text>
+
+  <!-- BARCELONA -->
+  <text x="1090" y="150" font-size="60" font-weight="600">Barcelona</text>
+  <text x="1090" y="210" font-size="36" class="suave">Verano de 1816: seco</text>
+
+  <rect x="1090" y="430" width="10" height="330" rx="4" fill="var(--seco)"/>
+  <text x="1135" y="465" font-size="44" font-weight="600">1817</text>
+  <text x="1125" y="620" font-size="170" font-weight="600">196,3</text>
+  <text x="1135" y="685" font-size="38">litros por m² en todo el año</text>
+  <text x="1135" y="750" font-size="30" class="suave">el más bajo registrado en la ciudad, según el estudio</text>
+
+  <text x="130" y="1020" font-size="28" class="suave">Fuente: Trigo et al. 2009, salvo el ejemplo · litros por m²</text>
+</svg>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena E: lo que no se sabe</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script src="../../animacion/planos/causa-dudosa.js"></script>
+<script>
+// Idea: no está claro que el volcán causara la baja presión. Schurer et al. 2019: "some evidence"
+causaDudosa({
+  causa: { nombre: "Volcán", icono: "volcan", color: "var(--tinta)" },
+  efecto: { nombre: "Baja presión", icono: "presion", color: "var(--frio)" },
+  duracion: 9.06,
+  tiempos: { causa: [0.1, 1.2], efecto: [1, 2.4], rastro: [2.6, 5.4], duda: [5.4, 7] },
+  audio: { archivo: "../../prueba-gemini-001/v2/s5.wav", desde: 39.94 },
+});
+</script></body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena H, plano lleno</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script>
+// PRUEBA de plano lleno: imagen fija, sin tiempos ni voz.
+// Idea: en Barcelona pasó lo contrario. Trigo et al. 2009: 196,3 mm en 1817
+animar({ duracion: 4, zoom: [1, 1], dibujar() {
+  let rayos = "";
+  for (let i = 0; i < 48; i++) rayos += `<path d="M0,-815 V${i % 2 ? -860 : -900}" transform="rotate(${i * 7.5})"/>`;
+  return `<g transform="translate(960 540)"><g stroke="var(--sol)" stroke-width="18" stroke-linecap="round">${rayos}</g><circle r="770" fill="var(--sol)"/></g>` +
+    texto("Barcelona", 960, 210, 120, { ancla: "middle" }) +
+    texto("196,3", 960, 590, 420, { ancla: "middle" }) +
+    texto("litros por m²", 960, 800, 90, { ancla: "middle" }) +
+    texto("en todo 1817", 960, 960, 84, { ancla: "middle" });
+} });
+</script></body></html>

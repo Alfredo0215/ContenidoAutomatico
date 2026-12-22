@@ -4,7 +4,7 @@
 
 ## Qué es este proyecto
 - Visión a largo plazo: un sistema que automatiza, o convierte en una secuencia de pasos e instrucciones para Claude Code, el proceso de producir videos y Shorts de YouTube sobre temas que la investigación muestre con potencial.
-- Estado del proyecto y siguiente paso: ver `PLAN.md`. El código: `Info-youtube/Script.py` (toma de datos), `produccion/prueba_gemini.py` (voz con Gemini TTS) y `produccion/narrar.py` (voz con Kokoro, pendiente de migrar); entorno propio `produccion\.venv` con Python 3.12. El stack de producción sigue sin definir, salvo CapCut como editor y Gemini TTS como voz (provisional): no lo asumas; si una tarea depende de él, pregunta o declara el supuesto.
+- Estado del proyecto y siguiente paso: ver `PLAN.md`. El código: `Info-youtube/Script.py` (toma de datos), `produccion/prueba_gemini.py` (voz con Gemini TTS) y `produccion/narrar.py` (voz con Kokoro, pendiente de migrar); entorno propio `produccion\.venv` con Python 3.12. El stack de producción sigue sin definir, salvo animación por código (`produccion/animacion/`, video 001), CapCut para música y ensamblado, y Gemini TTS como voz (provisional): no lo asumas; si una tarea depende de él, pregunta o declara el supuesto.
 - Idioma de trabajo con el usuario: español.
 
 ## Para retomar el trabajo
@@ -21,6 +21,7 @@
   - No reescribas automáticamente su código. Sugiere el cambio, justifica por qué es mejor y explica el modelo de razonamiento para que pueda llegar solo a ese nivel.
   - Evita la sobre-ingeniería. Prefiere la solución más simple que funcione y menciona cuándo una opción más compleja sí estaría justificada.
   - Cuando escribas código nuevo que él pidió, explica las decisiones de diseño, no solo el resultado.
+- El objetivo es un proceso replicable, no resolver solo el video en curso. Separa lo común de los datos de cada video y prueba cada pieza común con datos de otro tema antes de darla por buena. Se reutilizan piezas, no la estructura del video (regla de cumplimiento 1).
 - Una cifra o afirmación que sostiene el ángulo de un video se toma del texto completo de la fuente, no de un resumen de buscador ni de una nota de prensa. Mientras no se haya leído, se marca "por confirmar" y el ángulo no se da por cerrado.
 - Antes de implementar algo no trivial, di en pocas líneas qué vas a hacer y por qué. No construyas varias piezas a la vez sin que se haya validado la anterior.
 
@@ -46,7 +47,6 @@ Estas reglas existen porque el dossier documenta que YouTube no monetiza conteni
 ## Puntos abiertos que hay que resolver antes de construir
 Los siguientes puntos están sin resolver en el dossier. No construyas sobre ellos como si estuvieran resueltos:
 - Estado real de la restricción a "privado" para subidas por API desde proyectos no verificados (la documentación oficial y varios blogs se contradicen). Haz una subida de prueba antes de diseñar el paso de publicación.
-- Si la licencia gratuita de Remotion cubre el renderizado automatizado o requiere comprar "Renders".
 - Cuánto cuesta producir un video en el stack elegido frente al ingreso esperado por vista (Shorts paga muy poco por 1.000 vistas según estimaciones de terceros).
 - Cómo se alcanzarán los umbrales de monetización (1.000 suscriptores y 8.000 horas o 20M de vistas de Shorts en 90 días para nuevos solicitantes desde 2027-02-01).
 - Nicho y formato: decididos el 2026-11-03 (ver "Decisiones vigentes"). Se revisan en N = 15 videos publicados.
@@ -72,9 +72,9 @@ Arquitectura de carpetas (confirmada el 2026-11-05) y orden de fases: ver `PLAN.
 Resumen de lo que sigue en vigor. Historial completo, con fechas y razones: `docs/decisiones.md`.
 - **Nicho:** #4 Historia (2026-11-03). Reservas: #2 Divulgación, #10-es y #9-es. Filosofía medida y no adoptada (2026-12-12).
 - **Idioma de los videos:** español, provisional (2026-11-02).
-- **Formato de la fase 1:** solo largos de 8-12 min, imágenes fijas y voz sintética con Gemini 3.8 Flash TTS (voz `Charon`, una llamada por sección), provisional (2026-12-17; antes Kokoro desde 2026-12-13 y voz propia); el audio de cada video se genera y se cierra de una vez; sin Shorts (2026-11-03). Condiciones obligatorias: las imágenes explican y no decoran; la estructura cambia entre videos; mover la cámara no cuenta como variación. Rostro solo si la idea lo justifica.
+- **Formato de la fase 1:** solo largos de 8-12 min, planos animados por código (`produccion/animacion/`; adoptado para el video 001 el 2026-12-22, antes imágenes fijas) y voz sintética con Gemini 3.8 Flash TTS (voz `Charon`, una llamada por sección), provisional (2026-12-17; antes Kokoro desde 2026-12-13 y voz propia); el audio de cada video se genera y se cierra de una vez; sin Shorts (2026-11-03). Condiciones obligatorias: las imágenes explican y no decoran; la estructura cambia entre videos; mover la cámara no cuenta como variación. Rostro solo si la idea lo justifica.
 - **Temas excluidos del primer canal:** salud, finanzas, temas legales y política. El filtro A se aplica al guion que escribe la IA, sin importar quién lo lea (regla interna, más estricta que la de YouTube).
-- **Fase 1:** 3-5 videos que se publican; editor CapCut (costo [volátil]); carpetas `tema/`, `guion/`, `produccion/`, `publicar/` y `metricas/`.
+- **Fase 1:** 3-5 videos que se publican; CapCut para la música y el ensamblado final (costo [volátil]); carpetas `tema/`, `guion/`, `produccion/`, `publicar/` y `metricas/`.
 - **Copia de seguridad:** a mano en disco externo o USB, tras el paso 6 (voz) y tras el paso 7 (exportar); incluye audio, imágenes, proyecto de CapCut y video final.
 - **Referencia de vistas:** los propios videos publicados, comparados entre sí. La mediana de Historia quedó "sin base"; hueco de #4 = 2.
 - **Revisión de nicho, idioma y formato:** en N = 15 videos publicados. El nicho no se reabre al cerrar la fase 1.

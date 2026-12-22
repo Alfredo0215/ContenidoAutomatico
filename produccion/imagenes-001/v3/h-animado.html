@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena H: Barcelona</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script src="../../animacion/planos/cifra.js"></script>
+<script>
+// Idea: en Barcelona pasó lo contrario. Trigo et al. 2009: 196,3 mm en 1817
+cifraGrande({
+  titulo: "Barcelona", cifra: 196.3, decimales: 1, unidad: "litros por m²", color: "var(--sol)", rayos: true,
+  pies: [
+    { texto: "verano de 1816: seco", entrada: [0.8, 1.8] },
+    { texto: "en todo 1817", entrada: [3.2, 4.2] },
+    { texto: "el valor más bajo registrado", entrada: [10.9, 12.2] },
+  ],
+  duracion: 14.88,
+  tiempos: { fondo: [0, 2.6], contar: [4.8, 9] },
+  audio: { archivo: "../../prueba-gemini-001/v2/s5.wav", desde: 66.5 },
+});
+</script></body></html>

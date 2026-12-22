@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Video 001 · escena E, plano lleno</title>
+<link rel="stylesheet" href="../../animacion/estilo.css"></head>
+<body>
+<script src="../../animacion/motor.js"></script>
+<script src="../../animacion/piezas.js"></script>
+<script>
+// PRUEBA de plano lleno: imagen fija, sin tiempos ni voz.
+// Idea: no está claro que el volcán causara la baja presión. Schurer et al. 2019: "some evidence"
+// El humo se deshace antes de llegar a los anillos: si los tocara, afirmaría la causa.
+// Es una sola silueta con degradado, para que no se noten los círculos superpuestos.
+const HUMO = [[480, 350, 66], [545, 275, 88], [650, 225, 104], [770, 200, 96], [875, 190, 80], [960, 188, 58]];
+animar({ duracion: 4, zoom: [1, 1], dibujar() {
+  const anillos = [290, 400, 510, 620].map(r => `<ellipse cx="1650" cy="500" rx="${r}" ry="${r * 0.72}"/>`).join("");
+  const humo = HUMO.map(([x, y, r]) => `M${x - r},${y} a${r},${r} 0 1 1 ${2 * r},0 a${r},${r} 0 1 1 ${-2 * r},0 Z`).join("");
+  return `<g fill="none" stroke="var(--frio)" stroke-width="12">${anillos}</g>` +
+    `<linearGradient id="humo" gradientUnits="userSpaceOnUse" x1="430" y1="0" x2="1010" y2="0"><stop stop-color="#6f675c" stop-opacity=".9"/><stop offset="1" stop-color="#6f675c" stop-opacity="0"/></linearGradient><path d="${humo}" fill="url(#humo)"/>` +
+    `<path d="M-260,1100 C80,960 290,680 380,400 Q470,440 560,400 C650,680 860,960 1200,1100 Z" fill="var(--tinta)"/>` +
+    `<g style="--tinta: var(--papel)">${texto("Volcán", 470, 900, 110, { ancla: "middle" })}</g>` +
+    `<g class="halo">${texto("Baja presión", 1650, 530, 84, { ancla: "middle" })}${texto("?", 890, 640, 340, { ancla: "middle" })}</g>`;
+} });
+</script></body></html>
