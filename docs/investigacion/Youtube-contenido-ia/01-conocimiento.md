@@ -10,14 +10,14 @@
 
 **Contenido reutilizado.** Es una política separada de la de contenido inauténtico: clips, compilaciones y reacciones se evalúan por el aporte propio (comentario, transformación, valor educativo). [Hecho][F32, F11]
 
-**Divulgación de contenido sintético.** Obligatoria cuando el contenido parece realista y podría confundirse con personas, lugares o eventos reales (rostros o voces sintéticas, voz clonada, música generada, escenas realistas falsas). No se exige para contenido claramente irreal (animación, fantasía) ni para uso de IA en productividad (guiones, ideas, subtítulos). Divulgar no limita alcance ni ingresos; no divulgar de forma reiterada puede llevar a etiqueta manual o sanciones. [Hecho][F2, F13]
+**Divulgación de contenido sintético.** Obligatoria cuando el contenido parece realista y podría confundirse con personas, lugares o eventos reales (rostros o voces sintéticas, voz clonada, música generada, escenas realistas falsas). No se exige para contenido claramente irreal (animación, fantasía) ni para uso de IA en productividad (guiones, ideas, subtítulos, títulos, miniaturas). Divulgar no limita alcance ni ingresos; no divulgar de forma reiterada puede llevar a etiqueta manual o sanciones. [Hecho][F2, F13]
 
 **Cómo recomienda cada formato.**
-- Largo: título y miniatura producen el clic; luego cuenta la retención. [Inferencia][F14]
+- Largo: ver `docs/investigacion/calentamiento-canal-youtube/01-conocimiento.md` (migrado el 2026-12-22).
 - Shorts: no hay clic; el sistema muestra el video a una audiencia semilla y amplía o frena según vean o deslicen. [Hecho][F14]
 - YouTube no ha publicado señales ni pesos para Shorts. [Hecho][F14]
 
-**Umbrales y niveles de monetización.** Para nuevos solicitantes desde 2027-02-01: 1.000 suscriptores y 8.000 horas públicas en 365 días o 20M de vistas de Shorts en 90 días. Hoy: 4.000 horas o 10M. El nivel temprano (500 suscriptores y 3.000 horas o 3M de vistas Shorts) se mantiene. [Hecho][F3, F4][volátil]
+**Umbrales y niveles de monetización.** Para nuevos solicitantes desde 2027-02-01: 1.000 suscriptores y 8.000 horas públicas en 365 días o 20M de vistas de Shorts en 90 días. Hoy: 4.000 horas o 10M. El nivel temprano (500 suscriptores y 3.000 horas o 3M de vistas Shorts) se mantiene. [Hecho][F3, F4][volátil] Otros requisitos del programa: `02-panorama.md`, Restricciones.
 
 ## Conceptos derivados y relaciones
 - Originalidad → elegibilidad → ingresos. Sin elegibilidad, el RPM es irrelevante.

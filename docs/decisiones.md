@@ -154,3 +154,8 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
 - CapCut queda para la música y el ensamblado final. Descartado: montar en CapCut con imágenes fijas.
 - Límite de la prueba: el usuario comparó sabiendo cuál era cuál, y el nuestro se hizo para ese guion.
 - Cortina de sección en tinta oscura (`--cortina` en `estilo.css`) para todas las secciones. Descartado: azul, porque se confundía con el color del frío y dejaba un salto entre secciones.
+
+### 2026-12-22 — Canal y dossiers de investigación
+- El canal se crea antes de subir el primer video. Descartado: esperar a tener el video listo. Motivo: YouTube no exige videos previos y permite resolver antes la verificación. No se hace por "calentar" la cuenta: no se halló respaldo oficial para eso.
+- Los dossiers no se fusionan: cada dato vive en uno solo, según su tema, y `docs/investigacion/INDICE.md` indica cuál. Descartado: un dossier único, porque los [Fn] de cada uno apuntan a fuentes distintas y se romperían citas.
+- No se crea por ahora una skill para ordenar dossiers. En su lugar, `investigacion-profunda` pide el índice antes de investigar. Motivo: solo hay un caso hecho a mano.

@@ -9,8 +9,9 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 - Este dossier describe el dominio. Las decisiones del proyecto están en los archivos del proyecto.
 
 ## Alcance
-- Incluye: políticas de monetización y divulgación de YouTube para contenido con IA; qué influye en vistas (Shorts y largo); generación de ideas y validación de temas; herramientas de producción con IA (guion, voz, imagen/video, edición); automatización con la API de YouTube y con Claude Code; economía (RPM/CPM, umbrales de monetización). Mercados: español e inglés.
+- Incluye: políticas de monetización y divulgación de YouTube para contenido con IA; qué influye en vistas (Shorts); generación de ideas y validación de temas; herramientas de producción con IA (guion, voz, imagen/video, edición); automatización con la API de YouTube y con Claude Code; economía (RPM/CPM, umbrales de monetización). Mercados: español e inglés.
 - Excluye: estrategias de nicho específico, derechos de autor por tema, TikTok/Instagram salvo comparaciones puntuales, contenido para niños, anuncios de pago.
+- Arranque y crecimiento de un canal de video largo: dossier `docs/investigacion/calentamiento-canal-youtube/00-indice.md`. Reparto entre dossiers: `docs/investigacion/INDICE.md`.
 
 ## Tesis principales
 1. YouTube niega monetización al contenido producido en masa, repetitivo o hecho con plantillas con poca variación, y lo hace sin distinguir si se usó IA; la regla ya existía y se renombró como "inauthentic content" el 2025-07-15. [Hecho][F1, F32]
@@ -26,7 +27,7 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 
 ## Mapa conceptual
 - Elegibilidad de monetización → originalidad (política) → umbrales (YPP) → ingresos (RPM/CPM por formato e idioma).
-- Distribución → Shorts (prueba con audiencia semilla, visto vs deslizado) · largo (clic + retención).
+- Distribución → Shorts (prueba con audiencia semilla, visto vs deslizado) · largo (en el dossier `calentamiento-canal-youtube`).
 - Producción → idea → guion → voz → imagen/video → edición → subida → medición.
 - Automatización → API de subida y Analytics · renderizado por código (Remotion) · agentes (Claude Code).
 - Cumplimiento → divulgación sintética · originalidad · derechos de música/clips.
@@ -39,6 +40,8 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 - Detalle del "Shorts Creator Pool" y su umbral de 10M vistas en 90 días: una sola fuente, redacción ambigua.
 - No hay evidencia independiente de que la validación por "outliers" mejore resultados; las guías son de vendors.
 - No se midió tasa de éxito de canales con IA que cumplen la política (no hay datos).
+- No se determinó si para conservar el umbral de 4.000 horas cuenta la fecha de solicitud o la de aprobación.
+- La copia de la política de monetización [F1] consultada el 2026-12-22 muestra como última actualización julio de 2025, pero la prensa reporta una reorganización en julio de 2026 [F6]. Abrir la página vigente.
 
 ## Anexos (leer bajo demanda)
 - `docs/investigacion/Youtube-contenido-ia/01-conocimiento.md`: léelo cuando necesites definiciones, cómo funciona algo, heurísticas, criterios de decisión o errores comunes.
@@ -47,3 +50,4 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 
 ## Historial
 - 2026-11-01: versión inicial.
+- 2026-12-22: entran F37 y F38 (requisitos del programa de ingresos y etiquetas de IA) desde `calentamiento-canal-youtube`; sale hacia él la recomendación del video largo. Lo añadido tiene fecha 2026-12-22; el resto conserva la fecha de corte.

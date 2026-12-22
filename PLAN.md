@@ -6,6 +6,7 @@
 - **Fase 0 cerrada (2026-11-03).**
 - **Fase 1: plan aceptado (2026-11-05), video 001 en curso (paso 3 cerrado el 2026-12-17).** Producir y publicar 3-5 videos casi a mano, anotando tiempo y costo de cada paso.
 - **Siguiente acción (Claude, cuando el usuario lo pida): escribir el guion visual de la sección 1 (Gancho) en `produccion/guion-visual-001-s1.md`.** El usuario lo revisa antes de dibujar. Quedan 6 secciones: 1, 2, 3, 4, 6 y 7. Pasos 3 y 6 cerrados.
+- **En paralelo (usuario): crear el canal antes de la primera subida.** Falta confirmar cuenta (recomendado: canal nuevo dentro de la cuenta de Google actual), nombre y tono (serio o cercano). Con el tono, Claude propone nombres.
 - Código del proyecto: `Info-youtube/Script.py` (toma de datos del paso 4), `produccion/prueba_gemini.py` (paso 6, voz con Gemini; el que se usa) y `produccion/narrar.py` (Kokoro; queda hasta la migración). Uso: `produccion\.venv\Scripts\python produccion\prueba_gemini.py 001 [num_secciones] [vN para continuar]`; necesita la variable `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; un guion = 1 llamada por sección. Animación y montaje (adoptado para el video 001): `produccion/animacion/`, uso en su `LEEME.md`; necesita Edge, Node.js y FFmpeg.
 
 ## Fases
@@ -47,6 +48,8 @@ Pendientes que se resuelven antes del paso indicado (no bloquean el inicio):
 - Al cerrar el video 001: repartir en `metricas/registro-001.md` las 3-4 h de la prueba entre coste de una sola vez y trabajo del video.
 - Migración (fase D del plan de voz): pasar la síntesis de Gemini a `narrar.py` y retirar Kokoro. Claude propone el código; se hace cuando el usuario lo pida, no bloquea el video 001.
 - Antes del paso 7: reverificar costo y condiciones de CapCut [volátil] y localizar dónde guarda sus proyectos.
+- Antes del plano de la sección 1: leer los criterios sobre los primeros 30 segundos en `docs/investigacion/calentamiento-canal-youtube/01-conocimiento.md`.
+- Antes del paso 10: canal creado, teléfono verificado (sin eso, máximo 15 min por video, y el guion 001 ronda los 15) y verificación en dos pasos activa en la cuenta de Google [volátil].
 
 Notas que siguen vigentes:
 - **Tiempo por video:** el usuario no lo sabe aún (2026-11-03). No preguntarlo otra vez. Al terminar el primer video de la fase 1, recalcular el pago por hora con las horas reales (fórmula en `prueba-rentabilidad.md`, "Método"). Para las vistas se usan las del propio video, porque la mediana de 8.056 ya no sirve. Los minutos del registro son los del usuario; el trabajo de Claude (búsqueda y lectura de fuentes) no se cuenta. El pago por hora calculado con ellos mide el proceso asistido, no el hecho a mano.
@@ -73,6 +76,8 @@ Se hace un video completo hasta el paso 10 (publicado), se revisa el registro y 
 | 9 | **Revisión humana** con la lista de abajo | Aprobado o corregir | `publicar/` |
 | 10 | Subir a mano desde YouTube Studio | Video publicado | `publicar/` |
 | 11 | Anotar resultados a los 7 y 28 días (en paralelo con el siguiente video) | Vistas, CTR, duración media vista | `metricas/registro-NNN.md` |
+
+Orden real: 1, 2, 3, 6 y luego 4, 5 y 7 sección por sección. La voz va antes que las imágenes porque los planos se ajustan a sus tiempos.
 
 Si la IA ayuda con el guion, cada dato se verifica en la fuente y el ángulo es una decisión del usuario. Crear el canal se hace una sola vez y se anota aparte.
 
@@ -129,3 +134,4 @@ La última columna prepara la fase 2. Una suscripción mensual se reparte entre 
 - Elegir herramienta de producción → `docs/analisis/herramientas-evaluadas.md`
 - Razón o fecha de una decisión pasada → `docs/decisiones.md`
 - Método y resultado de la hipótesis de Historia (categorías, canales clasificados) → `docs/analisis/hipotesis-historia.md`
+- Publicar, titular o medir un video, o buscar qué dossier cubre un tema → `docs/investigacion/INDICE.md`

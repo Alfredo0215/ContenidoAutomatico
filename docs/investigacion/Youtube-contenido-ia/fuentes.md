@@ -1,4 +1,4 @@
-# Fuentes (consultadas hasta 2026-11-01)
+# Fuentes (consultadas hasta 2026-11-01; F37 y F38, el 2026-12-22)
 
 [F1] YouTube channel monetization policies · YouTube Help (Google) · https://support.google.com/youtube/answer/1311392 · publicado: desconocida · consultado: 2026-11-01 · tipo: primaria (vista parcial por resultado de búsqueda)
 [F2] Disclosing use of altered or synthetic content · YouTube Help (Google) · https://support.google.com/youtube/answer/14328491 · publicado: desconocida · consultado: 2026-11-01 · tipo: primaria (vista parcial por resultado de búsqueda)
@@ -36,3 +36,7 @@
 [F34] Temas de GitHub: faceless-video y remotion-video · GitHub · https://github.com/topics/faceless-video · publicado: desconocida · consultado: 2026-11-01 · tipo: secundaria
 [F35] Remotion com Claude Code: como transformar uma ideia em vídeo? · Hora de Codar · https://horadecodar.com.br/?p=44180 · publicado: desconocida · consultado: 2026-11-01 · tipo: secundaria
 [F36] ElevenLabs (reseña, costos a julio 2026) · Foreign Language Teaching Magazine · https://fltmag.com/?p=10384 · publicado: desconocida · consultado: 2026-11-01 · tipo: secundaria
+[F37] Programa de Socios: requisitos · YouTube Help (Google) · https://support.google.com/youtube/answer/72851 · publicado: desconocida · consultado: 2026-12-22 · tipo: primaria (migrada del dossier `calentamiento-canal-youtube`, F8)
+[F38] Improving AI labels for viewers and creators · YouTube Blog · https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/ · publicado: 2026-05 · consultado: 2026-12-22 · tipo: primaria (migrada del dossier `calentamiento-canal-youtube`, F21)
+
+Reconsultadas el 2026-12-22 en el dossier `calentamiento-canal-youtube`: F1, F2, F3 y F6 (allí F5, F7, F9 y F6).

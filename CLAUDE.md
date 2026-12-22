@@ -36,6 +36,7 @@ Estas reglas existen porque el dossier documenta que YouTube no monetiza conteni
 7. Si el usuario pide algo que contradice estas reglas, explícale el riesgo con la evidencia del dossier y pregunta cómo quiere proceder.
 
 ## Cómo usar el dossier de investigación
+- Hay más de un dossier: `docs/investigacion/INDICE.md` dice cuál cubre cada tema.
 - El índice (`00-indice.md`) se carga en cada sesión. Los anexos se leen solo cuando hacen falta:
   - `docs/investigacion/Youtube-contenido-ia/01-conocimiento.md`: definiciones, mecanismos, heurísticas, criterios de decisión, errores comunes.
   - `docs/investigacion/Youtube-contenido-ia/02-panorama.md`: herramientas, costos, restricciones, viabilidad y riesgos.
