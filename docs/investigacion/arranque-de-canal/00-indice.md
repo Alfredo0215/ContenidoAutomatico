@@ -10,7 +10,7 @@ Fecha de corte: 2026-12-22 · Perfil: proyecto · Modo: directo
 
 ## Alcance
 - Incluye: afirmaciones sobre "calentar" un canal; preparación y primeras semanas; crecimiento orgánico en video largo.
-- Excluye: TikTok, publicidad pagada, patrocinios, estrategia de nicho concreta. Monetización, originalidad y declaración de IA están en `docs/investigacion/Youtube-contenido-ia/00-indice.md`. Reparto entre dossiers: `docs/investigacion/INDICE.md`.
+- Excluye: TikTok, publicidad pagada, patrocinios, estrategia de nicho concreta. Monetización, originalidad y declaración de IA están en `docs/investigacion/contenido-con-ia/00-indice.md`. Reparto entre dossiers: `docs/investigacion/INDICE.md`.
 - Las referencias [Fn] de este dossier son propias: no equivalen a las del otro.
 
 ## Tesis principales
@@ -26,7 +26,7 @@ Fecha de corte: 2026-12-22 · Perfil: proyecto · Modo: directo
   - Apelación: impresiones y CTR (título + miniatura) [Hecho][F13]
   - Permanencia: retención, introducción de 30 s [Hecho][F14]
   - Satisfacción: encuestas y señales de valor [Hecho][F3]
-- Monetización (distinta de recomendación) [Inferencia][F1, F8]: ver `Youtube-contenido-ia`
+- Monetización (distinta de recomendación) [Inferencia][F1, F8]: ver `contenido-con-ia`
 
 ## Huecos y desacuerdos abiertos
 - No se halló un pronunciamiento oficial que nombre el "calentamiento". La tesis 1 es ausencia de evidencia, no una refutación probada.
@@ -34,10 +34,10 @@ Fecha de corte: 2026-12-22 · Perfil: proyecto · Modo: directo
 - No se estableció una frecuencia óptima de publicación ni un umbral universal de CTR o retención.
 
 ## Anexos (leer bajo demanda)
-- `docs/investigacion/calentamiento-canal-youtube/01-conocimiento.md`: cómo funciona, heurísticas, criterios y errores comunes.
-- `docs/investigacion/calentamiento-canal-youtube/02-panorama.md`: requisitos, restricciones, riesgos y viabilidad.
-- `docs/investigacion/calentamiento-canal-youtube/fuentes.md`: referencias [Fn].
+- `docs/investigacion/arranque-de-canal/01-conocimiento.md`: cómo funciona, heurísticas, criterios y errores comunes.
+- `docs/investigacion/arranque-de-canal/02-panorama.md`: requisitos, restricciones, riesgos y viabilidad.
+- `docs/investigacion/arranque-de-canal/fuentes.md`: referencias [Fn].
 
 ## Historial
 - 2026-12-22: versión inicial.
-- 2026-12-22: monetización, originalidad y declaración de IA migradas a `Youtube-contenido-ia`; entra F22 (recomendación del video largo).
+- 2026-12-22: monetización, originalidad y declaración de IA migradas a `contenido-con-ia`; entra F22 (recomendación del video largo).

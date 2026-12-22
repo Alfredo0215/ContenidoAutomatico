@@ -31,6 +31,7 @@ YouTube no monetiza contenido masivo, repetitivo o de plantilla, y aplica la pol
 ## Convenciones del repositorio
 - Notas de trabajo y decisiones: Markdown en español.
 - Credenciales y claves de API, fuera del repositorio (variables de entorno o archivo ignorado por git). No las imprimas ni las repitas.
+- Nombres: minúsculas, sin tildes ni espacios, con guiones (`causa-dudosa.js`); en Python, guion bajo (`medir_temas.py`). El nombre dice qué contiene. El número `NNN` identifica el mismo video en todas las carpetas; los planos empiezan por la letra de su escena. No renombres la carpeta raíz.
 - Registra cada decisión del usuario, con fecha, en `docs/decisiones.md`. Si cambia algo vigente, actualiza también la lista de abajo.
 - En `produccion/NNN/` queda solo lo vigente. Lo descartado va a `produccion/_archivo/`; no se borra sin preguntar.
 

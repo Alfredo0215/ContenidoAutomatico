@@ -17,7 +17,7 @@
 
 ## Restricciones
 - Técnicas: videos de más de 15 minutos requieren funciones intermedias. [Hecho][F10][volátil]
-- Monetización, originalidad, declaración de IA y umbrales: ver `docs/investigacion/Youtube-contenido-ia/02-panorama.md`, Restricciones y Costos.
+- Monetización, originalidad, declaración de IA y umbrales: ver `docs/investigacion/contenido-con-ia/02-panorama.md`, Restricciones y Costos.
 
 ## Viabilidad y riesgos (canal de video largo producido con IA)
 Tendría que cumplirse:

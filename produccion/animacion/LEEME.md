@@ -31,7 +31,7 @@ Cada archivo explica sus datos en las primeras líneas.
 ## Pasos para cada video
 1. **Guion visual** (`NNN/sN/guion-visual.md`): qué idea muestra cada plano y en qué segundo de la voz.
 2. **Elegir el tipo de plano** según la idea. Si no hay uno que sirva, se crea; no se fuerza la idea para que quepa.
-3. **Crear un `.html` por plano** con solo sus datos. Ejemplo: `001/s5/c2-animado.html`.
+3. **Crear un `.html` por plano** con solo sus datos. Se llama como su escena y lo que muestra: `c2-lluvia-y-frio`. Ejemplo: `001/s5/c2-lluvia-y-frio.html`.
 4. **Revisar en el navegador** con la voz. Con `?t=1.5` al final de la dirección se ve ese instante fijo.
 5. **Exportar a `.mp4`**, desde `produccion/`: `node animacion/exportar.mjs NNN/sN/plano.html`. El video sale junto al `.html`, con su voz, a 1920×1080 y 30 fotogramas por segundo.
 6. **Unir los planos**: `node animacion/unir.mjs NNN/sN/montaje.json`. Ejemplo: `001/s5/montaje.json`. Los planos deben ser seguidos: cada uno empieza donde acaba el anterior.

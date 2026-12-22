@@ -416,7 +416,7 @@ Se hace porque #10 pasó. Mismo método que la parte 1.
 Candidatos: #2, #4, #7, #9-es y #10-es, todos en español. Pesos: ingresos ×3, demanda ×2, hueco ×2, costo ×1 (máximo 24). Regla: un 1 en ingresos, demanda o hueco marca el nicho como **dudoso**.
 
 ### Método
-- **Demanda y hueco:** script del usuario con la YouTube Data API v3. Por tema: `search.list` (`q`, `type=video`, `maxResults=15`, `relevanceLanguage=es`); `videos.list` para vistas, fecha y duración; `channels.list` para suscriptores. Se quitan los videos de 3 min o menos (Shorts) y se quedan los 5 primeros por relevancia. Resultado: 124 filas (la búsqueda de Talgo devolvió 4). El CSV es `Info-youtube/datos_youtube.csv`. `Script.py` cambió después (otras búsquedas, 50 resultados y más columnas): ya no reproduce ese archivo.
+- **Demanda y hueco:** script del usuario con la YouTube Data API v3. Por tema: `search.list` (`q`, `type=video`, `maxResults=15`, `relevanceLanguage=es`); `videos.list` para vistas, fecha y duración; `channels.list` para suscriptores. Se quitan los videos de 3 min o menos (Shorts) y se quedan los 5 primeros por relevancia. Resultado: 124 filas (la búsqueda de Talgo devolvió 4). El CSV es `tema/medicion/nichos-2026-11-02.csv`. `medir_temas.py` cambió después (otras búsquedas, 50 resultados y más columnas): ya no reproduce ese archivo.
 - **Temas:** 5 por nicho, tomados de las pruebas baratas del filtro B. Para llegar a 5 se añadieron: en #4, "1816 año sin verano" y "Atlas catalán" (de la lista de #3); en #7, "AlphaGo" (de la lista de #6); en #9-es, "acueducto de Segovia" (tema nuevo).
 - **Ingresos y costo:** con los datos de AIR de la lista amplia, sin búsquedas nuevas, salvo el RPM de historia (ver abajo).
 

@@ -37,7 +37,7 @@
 - **Atribuir el éxito al calentamiento.** Se cambian a la vez tema, guion y preparación; detectarlo: ¿había un canal comparable sin calentar? [Inferencia][F19]
 - **Leer correlación como causa en frecuencia.** Un análisis de 10,2 M de canales asocia más subidas con más crecimiento; los canales que crecen también pueden publicar más porque les va bien o tienen más recursos. [Hipótesis][F18][volátil]
 - **Sub4sub o comprar vistas.** Riesgo de sanción y métricas que no reflejan interés real. [Hecho][F15, F16]
-- **Publicar en serie videos de plantilla.** Compromete la monetización del canal: ver `docs/investigacion/Youtube-contenido-ia/01-conocimiento.md`.
+- **Publicar en serie videos de plantilla.** Compromete la monetización del canal: ver `docs/investigacion/contenido-con-ia/01-conocimiento.md`.
 - **Perseguir un número universal de CTR o retención.** Las fuentes oficiales consultadas comparan contra el propio historial o contra videos de duración similar. [Inferencia][F13, F14]
 
 ## Debates abiertos

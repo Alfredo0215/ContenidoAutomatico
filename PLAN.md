@@ -6,7 +6,7 @@
 - **Fase 1 en curso, video 001** (1816, el año sin verano). Ángulo: "¿Fue culpa del volcán? Del frío, casi seguro; de la lluvia, solo en parte."
 - **Cerrados:** pasos 1, 2, 3 y 6 (tema, investigación, guion y voz). El audio dura 10:45 y está en `produccion/001/voz/`.
 - **En marcha:** pasos 4, 5 y 7, sección por sección: guion visual → revisión del usuario → planos → sección montada → revisión. Hecha la sección 5 (`produccion/001/s5/`). **Quedan 6: 1, 2, 3, 4, 6 y 7.** La estructura visual cambia entre secciones: no se copia la de la 5.
-- **Siguiente acción (Claude, cuando el usuario lo pida):** escribir el guion visual de la sección 1 (Gancho) en `produccion/001/s1/guion-visual.md`. Antes, leer los criterios sobre los primeros 30 segundos en `docs/investigacion/calentamiento-canal-youtube/01-conocimiento.md`.
+- **Siguiente acción (Claude, cuando el usuario lo pida):** escribir el guion visual de la sección 1 (Gancho) en `produccion/001/s1/guion-visual.md`. Antes, leer los criterios sobre los primeros 30 segundos en `docs/investigacion/arranque-de-canal/01-conocimiento.md`.
 - **En paralelo (usuario):** crear el canal antes de la primera subida. Falta confirmar cuenta (recomendado: canal nuevo dentro de la cuenta de Google actual), nombre y tono (serio o cercano). Con el tono, Claude propone nombres.
 
 ### Pendientes del video 001
@@ -30,7 +30,9 @@ Se hace un video completo hasta el paso 10 (publicado), se revisa el registro y 
 
 ## Carpetas y scripts
 ```
-tema/         tema-NNN.md (ángulo, fuentes, por qué este tema)
+tema/
+  tema-NNN.md ángulo, fuentes, por qué este tema
+  medicion/   común: medir_temas.py (API de YouTube) y los .csv medidos, con su fecha en el nombre
 guion/        guion-NNN.md
 produccion/
   voz.py      común: guion → audio (Gemini TTS)
@@ -41,14 +43,13 @@ produccion/
   _archivo/   pruebas y versiones descartadas (ver su LEEME.md)
 publicar/     ficha de subida y revisión (se crea en el paso 8)
 metricas/     registro-NNN.md (tiempo, costo y resultados)
-Info-youtube/ Script.py (mide temas con la API de YouTube) y sus datos
-docs/         decisiones.md, analisis/ (fase 0) e investigacion/ (dossiers)
+docs/         decisiones.md, analisis/ (nicho, imágenes y herramientas) e investigacion/ (dossiers)
 ```
 Las etapas se pasan archivos: así cada una se prueba sola y se puede cambiar una herramienta sin tocar el resto.
 
 - **Voz:** `produccion\.venv\Scripts\python produccion\voz.py 001 [num_secciones]`. Necesita `GEMINI_API_KEY`. Nivel gratuito: 3 llamadas/min y 10/día [volátil]; una llamada por sección. No regenera las secciones que ya tienen `.wav`.
 - **Animación:** necesita Edge, Node.js y FFmpeg.
-- **`Info-youtube\.venv`** usa `bin\`, no `Scripts\`: `Info-youtube\.venv\bin\python.exe`.
+- **Medir temas:** desde `tema\medicion`, `.venv\bin\python.exe medir_temas.py` (este entorno usa `bin\`, no `Scripts\`). Necesita `YOUTUBE_API_KEY`. Guarda `temas_medidos.csv`, que se sobrescribe en cada uso: para conservarlo, renómbralo con qué mide y la fecha.
 - Git no guarda `.mp4`, `.wav` ni `.mp3`: solo los protege la copia de seguridad a mano. Para un video, basta copiar `produccion/NNN/` y el proyecto de CapCut.
 
 ## Pasos de un video
@@ -92,7 +93,7 @@ El ángulo es una decisión del usuario. El registro se hace copiando las tablas
 ## Qué leer según la tarea
 - Animar o montar → `produccion/animacion/LEEME.md`; ejemplo terminado: `produccion/001/s5/guion-visual.md`
 - Publicar, titular, medir, monetizar o consultar políticas → `docs/investigacion/INDICE.md`
-- Derechos según el origen de una imagen → `docs/analisis/formato-imagenes-fijas.md`
+- Derechos según el origen de una imagen → `docs/analisis/imagenes-condiciones-y-derechos.md`
 - Razón o fecha de una decisión → `docs/decisiones.md`
 - Reabrir el nicho (N = 15) → `docs/analisis/criterios-nicho.md`, `nichos-candidatos.md`, `prueba-rentabilidad.md` e `hipotesis-historia.md`
 - Herramientas ya descartadas → `docs/analisis/herramientas-evaluadas.md`

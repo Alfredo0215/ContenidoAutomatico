@@ -11,7 +11,7 @@ El volcán pesó mucho en el frío y bastante menos en la lluvia. Si alguien ve 
 
 ## Escenas
 
-### A. Planteamiento (0:00,0 - 0:07,7) · `a-animado`
+### A. Planteamiento (0:00,0 - 0:07,7) · `a-europa`
 - **Idea:** en el mismo lugar, además de frío hubo lluvia.
 - **Se ve:** mapa con la región del estudio (40-55° N, 5° O-20° E) y un copo.
 - **Cambio en 0:01,8:** aparece una gota junto al copo.
@@ -26,8 +26,8 @@ El volcán pesó mucho en el frío y bastante menos en la lluvia. Si alguien ve 
 
 ### C. Cuánto influyó el volcán: IMG 4 (0:18,4 - 0:32,5)
 - **Pregunta que responde:** ¿cuánto más probable lo hizo el volcán?
-- **Plano 1 (0:18,4) · `c1-animado`:** una gota, "sin volcán"; en 0:25,2 pasa a "1,5 a 3 veces más probable la lluvia".
-- **Plano 2 (0:28,7) · `c2-animado`:** las gotas se encogen y a su lado se llenan 100 copos. "Lluvia: 1,5 a 3 veces" · "Frío: 7 a 100 veces".
+- **Plano 1 (0:18,4) · `c1-lluvia`:** una gota, "sin volcán"; en 0:25,2 pasa a "1,5 a 3 veces más probable la lluvia".
+- **Plano 2 (0:28,7) · `c2-lluvia-y-frio`:** las gotas se encogen y a su lado se llenan 100 copos. "Lluvia: 1,5 a 3 veces" · "Frío: 7 a 100 veces".
 - **Cuidado:** un dibujo = una vez, a la misma escala en los dos grupos. Lleno = mínimo; tenue = hasta el máximo. Así se ve que es un rango.
 - **Es la escena más importante:** el cambio de tamaño es la explicación, no un adorno.
 
@@ -38,7 +38,7 @@ El volcán pesó mucho en el frío y bastante menos en la lluvia. Si alguien ve 
 - **Cambio en 0:38,0:** "con o sin volcán".
 - **Cuidado:** el audio dice "la mayor parte" y el estudio dice "much of"; la pantalla no repite esa frase. Los óvalos son un símbolo, no datos medidos. No se rotula en pantalla porque confundía (usuario, 2026-12-21): **hay que decirlo en la descripción del video**.
 
-### E. Lo que no se sabe (0:39,9 - 0:49,0) · `e-animado`
+### E. Lo que no se sabe (0:39,9 - 0:49,0) · `e-causa-dudosa`
 - **Idea:** no está claro que el volcán causara la baja presión.
 - **Se ve:** volcán y baja presión.
 - **Cambio en 0:41,3:** el humo avanza hacia la baja presión y se deshace antes de tocarla (hay indicios, no prueba). **Cambio en 0:45,3:** aparece un "?".
@@ -49,24 +49,24 @@ El volcán pesó mucho en el frío y bastante menos en la lluvia. Si alguien ve 
 - **Texto:** los dos nombres.
 
 ### G. Lisboa: el truco del porcentaje (0:52,5 - 1:06,5)
-- **Plano 1 (0:52,5) · `g0-lisboa`:** la cámara se acerca a Lisboa y llueve; en 0:57,7 quedan solo dos gotas. Idea: llovió, pero poca agua.
-- **Plano 2 (1:00,4) · `g-animado`:** "Por ejemplo", un vaso casi vacío; en 1:02,5 el agua sube un poco y en 1:03,7 aparece "+200 %".
+- **Plano 1 (0:52,5) · `g1-lisboa`:** la cámara se acerca a Lisboa y llueve; en 0:57,7 quedan solo dos gotas. Idea: llovió, pero poca agua.
+- **Plano 2 (1:00,4) · `g2-vaso`:** "Por ejemplo", un vaso casi vacío; en 1:02,5 el agua sube un poco y en 1:03,7 aparece "+200 %".
 - **Cuidado:** el nivel (de 4 a 12 litros en un vaso de 60) es **inventado**. "Por ejemplo" es obligatorio y "Lisboa" no aparece en ese plano, para que no parezca un dato suyo.
 
-### H. Barcelona: lo contrario, IMG 6b (1:06,5 - 1:21,4)
+### H. Barcelona: lo contrario, IMG 6b (1:06,5 - 1:21,4) · `h-barcelona`
 - **Pregunta que responde:** ¿pasó lo mismo en toda la península?
 - **Se ve:** un sol grande con "Barcelona".
 - **Cambio en 1:09,7:** "en todo 1817"; en 1:11,5 crece la cifra: "196,3 litros por m²". **Cambio en 1:17,5:** "el valor más bajo registrado".
 - **Cuidado:** no se compara con la lluvia media actual; no hay fuente leída para esa cifra.
 
-### I. La sequía ya había empezado (1:21,4 - 1:29,3) · `i-animado`
+### I. La sequía ya había empezado (1:21,4 - 1:29,3) · `i-sequia`
 - **Idea:** la sequía es anterior al volcán.
 - **Se ve:** línea de tiempo a escala; la franja "Sequía" crece de 1812 a 1820.
 - **Cambio en 1:26,6:** cae la erupción (1815), con la franja ya empezada.
 
 ### J. Respuesta (1:29,3 - 1:39,3)
 - **Plano 1 (1:29,3 - 1:35,5) · `j1-peninsula`:** la península con una gota y un "?". Idea: aquí la lluvia queda sin explicar.
-- **Plano 2 (1:35,5 - 1:40,5) · `j2-animado`:** "¿Culpa del volcán?" · "Frío: casi seguro" · "Lluvia: solo en parte". Dura 1,2 s más que la voz: es la pausa entre secciones.
+- **Plano 2 (1:35,5 - 1:40,5) · `j2-respuesta`:** "¿Culpa del volcán?" · "Frío: casi seguro" · "Lluvia: solo en parte". Dura 1,2 s más que la voz: es la pausa entre secciones.
 
 ## Resumen
 13 planos en 10 escenas. Empieza y acaba con la cortina de sección. Montados en `seccion-5.mp4` (100,5 s) con `montaje.json`. Las rondas anteriores están en `produccion/_archivo/001/`.

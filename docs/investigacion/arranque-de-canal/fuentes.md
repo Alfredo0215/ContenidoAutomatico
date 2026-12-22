@@ -42,6 +42,6 @@
 
 [F21] Improving AI labels for viewers and creators · YouTube Blog · https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/ · publicado: 2026-05 · consultado: 2026-12-22 · tipo: primaria
 
-[F22] How the YouTube Shorts Algorithm Works in 2026, in YouTube's Words · OutlierKit · https://outlierkit.com/resources/youtube-shorts-algorithm/ · publicado: desconocida · consultado: 2026-11-01 · tipo: secundaria (migrada del dossier `Youtube-contenido-ia`, F14)
+[F22] How the YouTube Shorts Algorithm Works in 2026, in YouTube's Words · OutlierKit · https://outlierkit.com/resources/youtube-shorts-algorithm/ · publicado: desconocida · consultado: 2026-11-01 · tipo: secundaria (migrada del dossier `contenido-con-ia`, F14)
 
-F7 y F21 ya no se citan aquí: lo que sostenían está en `Youtube-contenido-ia` (allí F2 y F38). Sus números no se reutilizan.
+F7 y F21 ya no se citan aquí: lo que sostenían está en `contenido-con-ia` (allí F2 y F38). Sus números no se reutilizan.

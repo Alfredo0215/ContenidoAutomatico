@@ -23,7 +23,7 @@ Opinión de Claude (no es un dato): **A**, usando B y C como material dentro del
 ## Por qué este tema
 - **Demanda:** 1816 fue uno de los 4 de 5 temas de #4 que mostraron demanda en el paso 4 (`docs/analisis/nichos-candidatos.md`, tabla del paso 4).
 - **Hueco:** no cuenta como hueco. Ningún video cumple la regla (≥ 100k vistas en un canal de < 50k suscriptores, publicado desde el 2024-11-01).
-- **Videos existentes** (`Info-youtube/datos_youtube.csv`, búsqueda "1816 año sin verano"):
+- **Videos existentes** (`tema/medicion/nichos-2026-11-02.csv`, búsqueda "1816 año sin verano"):
 
 | Canal | Vistas | Suscriptores | Fecha | Clasificación | Título (resumen) |
 |---|---|---|---|---|---|

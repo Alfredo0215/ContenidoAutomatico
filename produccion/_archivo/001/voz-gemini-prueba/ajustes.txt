@@ -1,4 +1,0 @@
-modelo: gemini-3.8-flash-tts
-voz: Charon
-estilo: Narrador de documental de historia. Español latinoamericano neutro, tono sereno y claro, ritmo pausado.
-repeticiones: 2

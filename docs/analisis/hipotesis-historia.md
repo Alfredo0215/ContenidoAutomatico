@@ -26,7 +26,7 @@
    **Resultado (2026-11-08; revisión hecha a mano por el usuario):** Crónicas en Documental (`https://www.youtube.com/@CrónicasenDocumental`) es comparable; Secretos del Pasado (`https://www.youtube.com/@Secretosdel_Pasado`) no lo es. Señales de cada uno: tabla del punto 4. Hay un canal comparable: **el hueco de #4 baja de 3 a 2**. El resultado se usa en la revisión de N = 15; el nicho no se reabre al cerrar la fase 1.
 
 3. Señales que hay que mirar a mano (indicios, no pruebas): frecuencia de subida, voz sintética, videos casi idénticos y fuentes en la descripción.
-4. Clasificar los videos de #4 de `Info-youtube/datos_youtube.csv` que entran en la mediana (7 de 25) y recalcularla sin los que no sean comparables. Si queda casi sin muestra, no hay base para esperar 8.056 vistas.
+4. Clasificar los videos de #4 de `tema/medicion/nichos-2026-11-02.csv` que entran en la mediana (7 de 25) y recalcularla sin los que no sean comparables. Si queda casi sin muestra, no hay base para esperar 8.056 vistas.
 
    **Resultado (2026-11-08; revisión hecha a mano por el usuario, con el conteo de señales corregido):**
 

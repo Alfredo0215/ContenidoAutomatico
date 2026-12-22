@@ -11,7 +11,7 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 ## Alcance
 - Incluye: políticas de monetización y divulgación de YouTube para contenido con IA; qué influye en vistas (Shorts); generación de ideas y validación de temas; herramientas de producción con IA (guion, voz, imagen/video, edición); automatización con la API de YouTube y con Claude Code; economía (RPM/CPM, umbrales de monetización). Mercados: español e inglés.
 - Excluye: estrategias de nicho específico, derechos de autor por tema, TikTok/Instagram salvo comparaciones puntuales, contenido para niños, anuncios de pago.
-- Arranque y crecimiento de un canal de video largo: dossier `docs/investigacion/calentamiento-canal-youtube/00-indice.md`. Reparto entre dossiers: `docs/investigacion/INDICE.md`.
+- Arranque y crecimiento de un canal de video largo: dossier `docs/investigacion/arranque-de-canal/00-indice.md`. Reparto entre dossiers: `docs/investigacion/INDICE.md`.
 
 ## Tesis principales
 1. YouTube niega monetización al contenido producido en masa, repetitivo o hecho con plantillas con poca variación, y lo hace sin distinguir si se usó IA; la regla ya existía y se renombró como "inauthentic content" el 2025-07-15. [Hecho][F1, F32]
@@ -27,7 +27,7 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 
 ## Mapa conceptual
 - Elegibilidad de monetización → originalidad (política) → umbrales (YPP) → ingresos (RPM/CPM por formato e idioma).
-- Distribución → Shorts (prueba con audiencia semilla, visto vs deslizado) · largo (en el dossier `calentamiento-canal-youtube`).
+- Distribución → Shorts (prueba con audiencia semilla, visto vs deslizado) · largo (en el dossier `arranque-de-canal`).
 - Producción → idea → guion → voz → imagen/video → edición → subida → medición.
 - Automatización → API de subida y Analytics · renderizado por código (Remotion) · agentes (Claude Code).
 - Cumplimiento → divulgación sintética · originalidad · derechos de música/clips.
@@ -43,11 +43,11 @@ Fecha de corte: 2026-11-01 · Perfil: proyecto · Modo: directo
 - La copia de la política de monetización [F1] consultada el 2026-12-22 muestra como última actualización julio de 2025, pero la prensa reporta una reorganización en julio de 2026 [F6]. Abrir la página vigente.
 
 ## Anexos (leer bajo demanda)
-- `docs/investigacion/Youtube-contenido-ia/01-conocimiento.md`: léelo cuando necesites definiciones, cómo funciona algo, heurísticas, criterios de decisión o errores comunes.
-- `docs/investigacion/Youtube-contenido-ia/02-panorama.md`: léelo cuando necesites opciones concretas, herramientas, costos, restricciones o riesgos.
-- `docs/investigacion/Youtube-contenido-ia/fuentes.md`: léelo cuando necesites comprobar una referencia [Fn].
+- `docs/investigacion/contenido-con-ia/01-conocimiento.md`: léelo cuando necesites definiciones, cómo funciona algo, heurísticas, criterios de decisión o errores comunes.
+- `docs/investigacion/contenido-con-ia/02-panorama.md`: léelo cuando necesites opciones concretas, herramientas, costos, restricciones o riesgos.
+- `docs/investigacion/contenido-con-ia/fuentes.md`: léelo cuando necesites comprobar una referencia [Fn].
 
 ## Historial
 - 2026-11-01: versión inicial.
-- 2026-12-22: entran F37 y F38 (requisitos del programa de ingresos y etiquetas de IA) desde `calentamiento-canal-youtube`; sale hacia él la recomendación del video largo. Lo añadido tiene fecha 2026-12-22; el resto conserva la fecha de corte.
+- 2026-12-22: entran F37 y F38 (requisitos del programa de ingresos y etiquetas de IA) desde `arranque-de-canal`; sale hacia él la recomendación del video largo. Lo añadido tiene fecha 2026-12-22; el resto conserva la fecha de corte.
 - 2026-12-22: resuelta la duda sobre la licencia de Remotion; entra F39.

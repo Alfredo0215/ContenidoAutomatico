@@ -174,9 +174,16 @@ Historial completo, con fecha y razón. El resumen de lo vigente está en `CLAUD
   | Antes | Ahora |
   |---|---|
   | `produccion/prueba-gemini-001/v2` | `produccion/001/voz/` |
-  | `produccion/prueba-gemini-001/v1` | `produccion/_archivo/001/voz-gemini-prueba/` |
-  | `produccion/voz-001/` | `produccion/_archivo/001/voz-kokoro/` |
+  | `produccion/prueba-gemini-001/v1` y `produccion/voz-001/` | Borrados |
   | `produccion/guion-visual-001-s5.md` | `produccion/001/s5/guion-visual.md` |
   | `produccion/imagenes-001/v3/` (y 5 planos de `v2/`) | `produccion/001/s5/` |
   | `produccion/imagenes-001/v1`, `v2` | `produccion/_archivo/001/planos-v1/`, `planos-v2/` |
   | `produccion/notebooklm-001/` | `produccion/_archivo/001/notebooklm/` |
+  | `Info-youtube/Script.py` | `tema/medicion/medir_temas.py` |
+  | `Info-youtube/datos_youtube.csv` | `tema/medicion/nichos-2026-11-02.csv` |
+  | `Info-youtube/filosofia_medida.csv` y `_2.csv` | `tema/medicion/filosofia-tanda-1-2026-12-12.csv` y `-tanda-2-` |
+  | `docs/analisis/formato-imagenes-fijas.md` | `docs/analisis/imagenes-condiciones-y-derechos.md` |
+  | Dossier `Youtube-contenido-ia` | `docs/investigacion/contenido-con-ia/` |
+  | Dossier `calentamiento-canal-youtube` | `docs/investigacion/arranque-de-canal/` |
+- Borrado con el visto bueno del usuario: narraciones de Kokoro, pruebas de voz de Gemini, `.mp4` de las rondas 1 y 2, y los paquetes de Kokoro del entorno de `produccion/`.
+- La carpeta raíz no se renombra: las sesiones y la memoria de Claude Code dependen de su ruta.

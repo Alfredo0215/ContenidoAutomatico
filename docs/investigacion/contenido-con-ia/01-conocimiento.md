@@ -13,7 +13,7 @@
 **Divulgación de contenido sintético.** Obligatoria cuando el contenido parece realista y podría confundirse con personas, lugares o eventos reales (rostros o voces sintéticas, voz clonada, música generada, escenas realistas falsas). No se exige para contenido claramente irreal (animación, fantasía) ni para uso de IA en productividad (guiones, ideas, subtítulos, títulos, miniaturas). Divulgar no limita alcance ni ingresos; no divulgar de forma reiterada puede llevar a etiqueta manual o sanciones. [Hecho][F2, F13]
 
 **Cómo recomienda cada formato.**
-- Largo: ver `docs/investigacion/calentamiento-canal-youtube/01-conocimiento.md` (migrado el 2026-12-22).
+- Largo: ver `docs/investigacion/arranque-de-canal/01-conocimiento.md` (migrado el 2026-12-22).
 - Shorts: no hay clic; el sistema muestra el video a una audiencia semilla y amplía o frena según vean o deslicen. [Hecho][F14]
 - YouTube no ha publicado señales ni pesos para Shorts. [Hecho][F14]
 
